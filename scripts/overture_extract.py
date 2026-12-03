@@ -22,6 +22,7 @@ INCLUDE = re.compile(
     re.I,
 )
 OK_BASIC = {"automotive_service", "vehicle_service", "vehicle_parts_store", "automotive_repair", "car_wash"}
+NAME_EXCLUDE = re.compile(r"rent[ -]?a[ -]?car|car rental|rental|leasing|showroom|used cars|motors trading|real estate|cargo|shipping|freight", re.I)
 EXCLUDE = re.compile(
     r"parking|rental|rent[_ ]a|car[_ ]?dealer|dealership|used[_ ]?car|gas[_ ]?station|fuel|petrol|driving[_ ]?school|taxi|limo|"
     r"car[_ ]?sharing|charging[_ ]?station|ev[_ ]?charg|insurance|bank|hotel|restaurant|cafe",
@@ -68,7 +69,7 @@ def main():
         name = ((d.get("names") or {}).get("primary") or "").strip()
         hay = cat_txt + " " + name
         basic = (d.get("basic_category") or "").lower()
-        if not name or EXCLUDE.search(cat_txt):
+        if not name or EXCLUDE.search(cat_txt) or NAME_EXCLUDE.search(name):
             continue
         if basic:
             if basic not in OK_BASIC:
@@ -109,6 +110,7 @@ def main():
         city = a.get("locality") or a.get("county") or a.get("region")
         emirate = a.get("region")
         cats = d.get("categories") or {}
+        cat_txt = json.dumps({k: d.get(k) for k in ("categories", "basic_category", "taxonomy") if k in d})
         base = slugify(name) + ("-" + slugify(area) if area else "")
         if base in seen:
             base += "-" + hashlib.md5(pid.encode()).hexdigest()[:5]
