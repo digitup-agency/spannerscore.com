@@ -23,24 +23,28 @@ const SERVICES = [
   { slug: "auto-parts", name: "Auto parts shops", short: "auto parts", re: /parts|spare/i },
 ];
 const servicesOf = (g) => {
-  const hay = [g.category, ...(g.alt_categories || []), g.name].join(" ");
+  const hay = [g.cat_text, ...(g.alt_categories || []), g.name].join(" ");
   const s = SERVICES.filter((x) => x.re.test(hay)).map((x) => x.slug);
   return s.length ? s : ["car-repair"];
 };
 
+// Stage 1: only Dubai is indexable (see CLAUDE.md stage gates)
+const STAGE_CITIES = (process.env.STAGE_CITIES || "dubai").split(",");
+const EMIRATES = { "دبي": "Dubai", "أبو ظبي": "Abu Dhabi", "ابوظبي": "Abu Dhabi", "الشارقة": "Sharjah", "إمارة عجمان": "Ajman", "عجمان": "Ajman", "رأس الخيمة": "Ras Al Khaimah", "الفجيرة": "Fujairah", "أم القيوين": "Umm Al Quwain" };
 const slug = (s) => (s || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const cityName = (g) => {
-  const c = (g.city || g.emirate || "").replace(/^(emirate of|imarat)\s+/i, "").trim();
-  return c || "UAE";
+  const e = EMIRATES[(g.emirate || "").trim()] || (g.emirate || "").replace(/^(emirate of)\s+/i, "").trim();
+  return /^[\x00-\x7F]+$/.test(e) && e ? e : "UAE";
 };
 
 for (const g of garages) {
   g.services = servicesOf(g);
   g.cityName = cityName(g);
   g.citySlug = slug(g.cityName);
+  if (g.area && !/[a-z]/i.test(g.area)) g.area = null; // non-Latin area name: drop until we have English
   g.areaSlug = g.area ? slug(g.area) : null;
-  g.indexable = Boolean(g.area && (g.phones?.length || g.websites?.length) && (g.confidence ?? 0) >= 0.6);
+  g.indexable = Boolean(g.area && (g.phones?.length || g.websites?.length) && (g.confidence ?? 0) >= 0.6 && STAGE_CITIES.includes(g.citySlug));
 }
 
 // ---------- layout ----------

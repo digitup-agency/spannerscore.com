@@ -21,6 +21,7 @@ INCLUDE = re.compile(
     r"automotive|motorcycle[_ ]?repair|auto[_ ]?glass|transmission|brake|muffler|wheel[_ ]?alignment",
     re.I,
 )
+OK_BASIC = {"automotive_service", "vehicle_service", "vehicle_parts_store", "automotive_repair", "car_wash"}
 EXCLUDE = re.compile(
     r"parking|rental|rent[_ ]a|car[_ ]?dealer|dealership|used[_ ]?car|gas[_ ]?station|fuel|petrol|driving[_ ]?school|taxi|limo|"
     r"car[_ ]?sharing|charging[_ ]?station|ev[_ ]?charg|insurance|bank|hotel|restaurant|cafe",
@@ -66,7 +67,13 @@ def main():
         cat_txt = json.dumps({k: d.get(k) for k in ("categories", "basic_category", "taxonomy") if k in d})
         name = ((d.get("names") or {}).get("primary") or "").strip()
         hay = cat_txt + " " + name
-        if not name or not INCLUDE.search(hay) or EXCLUDE.search(cat_txt):
+        basic = (d.get("basic_category") or "").lower()
+        if not name or EXCLUDE.search(cat_txt):
+            continue
+        if basic:
+            if basic not in OK_BASIC:
+                continue
+        elif not INCLUDE.search(hay):
             continue
         # country guard (bbox also covers bits of Oman / Saudi / Qatar)
         addrs = d.get("addresses") or []
@@ -80,7 +87,7 @@ def main():
     divs = f"{BUCKET}{rel}/theme=divisions/type=division_area/*"
     con.execute(f"""
         CREATE TABLE d AS
-        SELECT names.primary AS name, subtype, geometry
+        SELECT coalesce(map_extract(names.common,'en')[1], names.primary) AS name, names.primary AS name_local, subtype, geometry
         FROM read_parquet('{divs}', hive_partitioning=1)
         WHERE country = 'AE' AND subtype IN ('region','county','locality','macrohood','neighborhood','microhood')
     """)
@@ -116,6 +123,7 @@ def main():
             "city": city,
             "area": area,
             "category": cats.get("primary") or d.get("basic_category"),
+            "cat_text": " ".join(re.findall(r"[a-z_]{3,}", cat_txt.lower()))[:400],
             "alt_categories": cats.get("alternate") or [],
             "websites": d.get("websites") or [],
             "phones": d.get("phones") or [],
