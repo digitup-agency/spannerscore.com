@@ -17,6 +17,7 @@ _Updated 2026-12-04_
 - [x] DataForSEO secrets set; first run OK (800 kw, cost $0.09)
 
 ## Next (Claude)
+0. Implement owner SEO rules (.claude/skills/seo-page-standards): unique descriptions (Editor), nofollow all outbound, website check job, Google Maps links + 'Take me there' mobile button. Ask owner for Maps Embed API key only if embeds are wanted.
 1. Check Overture run output (data/overture_summary.json); tune include/exclude filters; QA 50 listings.
 2. Run keyword job once secrets exist; map volumes to page templates; pick first 500 indexable URLs.
 3. Price-guide pages (car AC regas, tyres, service) — first-party data via garage outreach.
