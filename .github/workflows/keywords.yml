@@ -1,0 +1,33 @@
+name: Keyword research (DataForSEO)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/dataforseo_keywords.py"
+      - ".github/workflows/keywords.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-commit
+  cancel-in-progress: false
+
+jobs:
+  volumes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/dataforseo_keywords.py
+        env:
+          DATAFORSEO_LOGIN: ${{ secrets.DATAFORSEO_LOGIN }}
+          DATAFORSEO_PASSWORD: ${{ secrets.DATAFORSEO_PASSWORD }}
+      - name: Commit data
+        run: |
+          git config user.name "spannerscore-bot"
+          git config user.email "bot@spannerscore.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "data: keyword volumes $(date -u +%F)"
+          git pull --rebase origin main && git push
