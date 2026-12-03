@@ -5,6 +5,8 @@ import path from "node:path";
 
 const SITE = (process.env.SITE_URL || "https://spannerscore.com").replace(/\/$/, "");
 const OUT = "dist";
+// Pre-launch: everything noindex until SITE_LIVE=1 is set on Cloudflare Pages (owner request 2026-12-04)
+const LIVE = process.env.SITE_LIVE === "1";
 const TODAY = new Date().toISOString().slice(0, 10);
 const garages = fs.existsSync("data/garages.json") ? JSON.parse(fs.readFileSync("data/garages.json", "utf8")) : [];
 
@@ -77,7 +79,7 @@ function page({ url, title, desc, body, index = true, crumbs = [], jsonld = [] }
     : "";
   return `<!doctype html><html lang="en-AE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${canon}">
-<meta name="robots" content="${index ? "index,follow" : "noindex,follow"}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canon}"><meta property="og:site_name" content="SpannerScore">
+<meta name="robots" content="${index && LIVE ? "index,follow" : "noindex,follow"}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canon}"><meta property="og:site_name" content="SpannerScore">
 <style>${CSS}</style>${ld}</head><body>
 <header><div class="wrap bar"><a class="logo" href="/">Spanner<span>Score</span></a><nav><a href="/dubai/">Dubai</a><a href="/abu-dhabi/">Abu Dhabi</a><a href="/for-garages/">For garages</a></nav></div></header>
 <main class="wrap">${crumbHtml}${body}</main>
@@ -232,6 +234,10 @@ write(
 fs.writeFileSync(path.join(OUT, "404.html"), page({ url: "/404/", title: "Not found | SpannerScore", desc: "Page not found", body: `<h1>Page not found</h1><p><a href="/">Back to home</a></p>`, index: false }));
 fs.writeFileSync(path.join(OUT, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 fs.writeFileSync(
+  path.join(OUT, "_headers"),
+  `https://:project.pages.dev/*\n  X-Robots-Tag: noindex\nhttps://:version.:project.pages.dev/*\n  X-Robots-Tag: noindex\n${LIVE ? "" : "/*\n  X-Robots-Tag: noindex\n"}`
+);
+if (LIVE) fs.writeFileSync(
   path.join(OUT, "sitemap.xml"),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${written.map((u) => `<url><loc>${SITE}${u}</loc><lastmod>${TODAY}</lastmod></url>`).join("")}</urlset>`
 );
@@ -239,4 +245,4 @@ fs.writeFileSync(
   path.join(OUT, "llms.txt"),
   `# SpannerScore\n> Independent directory of garages and car services in the UAE (Dubai, Abu Dhabi, Sharjah and more), organised by emirate, area and service.\n\n## Key pages\n${cityLinks.map(([s, c]) => `- [Garages in ${c}](${SITE}/${s}/)`).join("\n")}\n- [How we list garages](${SITE}/how-we-list/)\n- [Data sources](${SITE}/data-sources/)\n`
 );
-console.log(`built ${garages.length} garages, ${written.length} indexable URLs`);
+console.log(`LIVE=${LIVE} built ${garages.length} garages, ${written.length} indexable URLs`);

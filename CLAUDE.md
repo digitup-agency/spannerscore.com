@@ -10,6 +10,7 @@ Directory of garages & car services in the UAE (start: Dubai). Owner: Digitup (d
 - Reports go to Google Drive folder `1CwEpVeTCcEb3JhfLAFlXos36Xq-9qQ5x`.
 
 ## Hard rules
+- PRE-LAUNCH: all pages noindex (meta + X-Robots-Tag) and no sitemap until owner confirms go-live; then set Pages env SITE_LIVE=1. pages.dev is always noindex.
 - Never scrape or copy Google Maps / Google reviews or any platform's reviews. Open data, official registries, business websites, own users only.
 - No fake reviews, no fake "verified" claims, no aggregateRating schema until we hold real first-party reviews.
 - No health/medical verticals (UAE health-ad licensing).
