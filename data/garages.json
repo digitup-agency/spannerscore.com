@@ -1301,35 +1301,6 @@
 ]
 },
 {
-"id": "842c7617-4d62-4a40-b2e3-6a5b1df12a5d",
-"slug": "al-fattan-ship-industry",
-"name": "Al Fattan Ship Industry",
-"lat": 24.703245,
-"lon": 54.6605,
-"emirate": "Abu Dhabi Emirate",
-"city": "Al Sader",
-"area": null,
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.alfattan.net/"
-],
-"phones": [
-"+97125627742"
-],
-"socials": [
-"https://www.facebook.com/1538746329774802"
-],
-"address": "- Al Sadr Port - As Sadr St",
-"brand": null,
-"confidence": 0.777,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "97ed8205-cd32-4f97-89d0-6fce566837dd",
 "slug": "car-wash-al-shamkha-mll",
 "name": "Car Wash Al Shamkha Mll",
@@ -2185,33 +2156,6 @@
 "address": "Al Kafa-ah 2 St",
 "brand": null,
 "confidence": 0.675,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "2b7eacc0-257b-4f32-ba07-96ecef247384",
-"slug": "al-meera-motors-llc",
-"name": "الميرا للسيارات ذ.م.م Al MEERA Motors LLC",
-"lat": 24.178391,
-"lon": 55.764198,
-"emirate": "Abu Dhabi Emirate",
-"city": "Industrial Area",
-"area": null,
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+971502021165"
-],
-"socials": [
-"https://www.facebook.com/1695475003856021"
-],
-"address": "al ain industries ",
-"brand": null,
-"confidence": 0.672,
 "sources": [
 "Overture",
 "meta"
@@ -4747,33 +4691,6 @@
 ]
 },
 {
-"id": "bba22770-aebf-48b8-a43a-cbbbfba106c2",
-"slug": "records-marine",
-"name": "Records Marine",
-"lat": 24.478157,
-"lon": 54.358173,
-"emirate": "Abu Dhabi Emirate",
-"city": "Abu Dhabi",
-"area": null,
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"https://www.linkedin.com/company/records-marine"
-],
-"phones": [],
-"socials": [
-"https://www.facebook.com/277972502066679"
-],
-"address": "Cloud Desk D08, 11th Floor",
-"brand": null,
-"confidence": 0.287,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "ea0e45e2-f1ac-49e8-b0e1-0b0c5555f378",
 "slug": "carrera-autoworkshop-al-ain",
 "name": "Carrera AutoWorkshop Al Ain",
@@ -5659,33 +5576,6 @@
 ]
 },
 {
-"id": "2177faaf-05db-4ba1-9404-8e51ab7d63b8",
-"slug": "magellan-marine-equipment-al-bateen",
-"name": "Magellan Marine Equipment",
-"lat": 24.449989,
-"lon": 54.334225,
-"emirate": "Abu Dhabi Emirate",
-"city": "Abu Dhabi",
-"area": "Al Bateen",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+97126668334"
-],
-"socials": [
-"https://www.facebook.com/165320304257169"
-],
-"address": "Al Bateen St",
-"brand": null,
-"confidence": 0.831,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "b83d51e5-8871-44ae-8b41-e56ca15f7ba4",
 "slug": "liberty-tyre-center-al-bateen",
 "name": "Liberty Tyre Center",
@@ -5715,33 +5605,6 @@
 ]
 },
 {
-"id": "54daaab7-5d72-4369-81eb-2baaa99f4842",
-"slug": "delma-industrial-supplies-and-marine-services-al-bateen",
-"name": "Delma Industrial Supplies and Marine Services",
-"lat": 24.450266,
-"lon": 54.334354,
-"emirate": "Abu Dhabi Emirate",
-"city": "Abu Dhabi",
-"area": "Al Bateen",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+97126668153"
-],
-"socials": [
-"https://www.facebook.com/202895043232592"
-],
-"address": "- King Abdullah Bin Abdulaziz Al Saud St",
-"brand": null,
-"confidence": 0.587,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "477c72d0-a9be-4f01-9641-83019ecca63d",
 "slug": "masterline-car-cleaning-al-bateen",
 "name": "Masterline Car Cleaning",
@@ -5765,33 +5628,6 @@
 "address": "nation galleria",
 "brand": null,
 "confidence": 0.525,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "8c3694cf-b25d-4790-af6d-d5faa1443d67",
-"slug": "secure-establishment-al-bateen",
-"name": "Secure Establishment",
-"lat": 24.450714,
-"lon": 54.333344,
-"emirate": "Abu Dhabi Emirate",
-"city": "Abu Dhabi",
-"area": "Al Bateen",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+971543328267"
-],
-"socials": [
-"https://www.facebook.com/102976892847010"
-],
-"address": "The Abu Dhabi Edition",
-"brand": null,
-"confidence": 0.353,
 "sources": [
 "Overture",
 "meta"
@@ -6383,35 +6219,6 @@
 "address": "Mussafah number M 5",
 "brand": null,
 "confidence": 0.545,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "26e1de42-bc26-46a0-ae82-ac8ad0355b99",
-"slug": "abu-dhabi-diving-centre-al-kasir",
-"name": "Abu Dhabi Diving Centre",
-"lat": 24.473555,
-"lon": 54.324554,
-"emirate": "Abu Dhabi Emirate",
-"city": "Abu Dhabi",
-"area": "Al Kasir",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.abudhabimarine.ae/"
-],
-"phones": [
-"+971502028357"
-],
-"socials": [
-"https://www.facebook.com/113132951754985"
-],
-"address": "شارع المرسى",
-"brand": null,
-"confidence": 0.328,
 "sources": [
 "Overture",
 "meta"
@@ -7096,36 +6903,6 @@
 ]
 },
 {
-"id": "d4826e45-de92-4e67-958e-6dfe728e79e9",
-"slug": "class-marine-boats-trading-llc-al-mushrif",
-"name": "Class Marine Boats Trading LLC",
-"lat": 24.453524,
-"lon": 54.377438,
-"emirate": "Abu Dhabi Emirate",
-"city": "Abu Dhabi",
-"area": "Al Mushrif",
-"category": "automotive_service",
-"cat_text": "basic_category automotive_service taxonomy primary automotive_service hierarchy travel_and_transportation vehicle_service automotive_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.classmarine.ae"
-],
-"phones": [
-"+97126711147"
-],
-"socials": [
-"https://www.facebook.com/107429568454773",
-"https://www.instagram.com/classmarineuae"
-],
-"address": "PO Box 3703 Yas Marina Dry Circuit",
-"brand": null,
-"confidence": 0.77,
-"sources": [
-"Foursquare",
-"Overture"
-]
-},
-{
 "id": "5d1dc5e6-c81a-432d-bc87-c5c8dea2718f",
 "slug": "al-masaood-tba-al-mushrif",
 "name": "Al Masaood TBA",
@@ -7761,60 +7538,6 @@
 "address": "2nd Street Airport Road - beside Carrefour",
 "brand": "Mercedes-Benz",
 "confidence": 0.477,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "b3b8a2f1-1481-4075-b3da-5085ec59bc67",
-"slug": "terminal-subsea-solutions-al-reem-island",
-"name": "Terminal Subsea Solutions",
-"lat": 24.48871,
-"lon": 54.402237,
-"emirate": "Abu Dhabi Emirate",
-"city": "Abu Dhabi",
-"area": "Al Reem Island",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.tss-marine.com/"
-],
-"phones": [],
-"socials": [
-"https://www.facebook.com/327290538025012"
-],
-"address": "city of lights, Reem Island",
-"brand": null,
-"confidence": 0.54,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "717ddb30-53b3-4b6f-90fc-a14a25302d45",
-"slug": "terminal-subsea-solutions-al-reem-island-51d2a",
-"name": "Terminal Subsea Solutions",
-"lat": 24.499201,
-"lon": 54.404873,
-"emirate": "Abu Dhabi Emirate",
-"city": "Abu Dhabi",
-"area": "Al Reem Island",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.tss-marine.com/"
-],
-"phones": [],
-"socials": [
-"https://www.facebook.com/327290538025012"
-],
-"address": "city of lights, Reem Island",
-"brand": null,
-"confidence": 0.54,
 "sources": [
 "Overture",
 "meta"
@@ -9204,60 +8927,6 @@
 ]
 },
 {
-"id": "6445ab2e-26ed-46b1-a0d2-adf584bed698",
-"slug": "al-shalila-al-zahiyah",
-"name": "Al Shalila - الشليلة",
-"lat": 24.506367,
-"lon": 54.386272,
-"emirate": "Abu Dhabi Emirate",
-"city": "Abu Dhabi",
-"area": "Al Zahiyah",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+971588828893"
-],
-"socials": [
-"https://www.facebook.com/111150038452477"
-],
-"address": "Al Shalela Boat Service - ميناء زايد  ",
-"brand": null,
-"confidence": 0.788,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "85fb24f6-8f31-46b3-a14d-84f8226740b9",
-"slug": "sea-gate-marine-and-fishing-equipment-llc-al-zahiyah",
-"name": "Sea Gate Marine and Fishing Equipment LLC",
-"lat": 24.500483,
-"lon": 54.377537,
-"emirate": "Abu Dhabi Emirate",
-"city": "Abu Dhabi",
-"area": "Al Zahiyah",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+97126772022"
-],
-"socials": [
-"https://www.facebook.com/795585900569495"
-],
-"address": "BERGER KING BUILDINGM",
-"brand": null,
-"confidence": 0.787,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "8f11a68b-2ea8-4055-86b2-21677bb67107",
 "slug": "tambay-auto-garage-al-zahiyah",
 "name": "Tambay Auto Garage",
@@ -10312,33 +9981,6 @@
 ]
 },
 {
-"id": "e9f330a1-1a7a-44f1-98da-67fd94d4e10c",
-"slug": "al-seer-marine-supplies-equipment-co-pjsc-icad-i",
-"name": "Al Seer Marine Supplies & Equipment Co PJSC",
-"lat": 24.315628,
-"lon": 54.475941,
-"emirate": "Abu Dhabi Emirate",
-"city": "Musaffah",
-"area": "ICAD I",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"https://alseermarine.com/"
-],
-"phones": [
-"+97125511336"
-],
-"socials": [],
-"address": "أبو ظبي",
-"brand": null,
-"confidence": 0.85,
-"sources": [
-"Microsoft",
-"Overture"
-]
-},
-{
 "id": "e9846c40-f41f-4ad1-a43d-d0e22b4bdd15",
 "slug": "super-sense-automobile-workshop-icad-i",
 "name": "Super Sense Automobile Workshop",
@@ -10509,35 +10151,6 @@
 ]
 },
 {
-"id": "8eb1b797-774d-4158-ac3f-54ae8d605d70",
-"slug": "sea-king-houseboat-icad-i",
-"name": "Sea King Houseboat",
-"lat": 24.329597,
-"lon": 54.478497,
-"emirate": "Abu Dhabi Emirate",
-"city": "Abu Dhabi Industrial City",
-"area": "ICAD I",
-"category": "automotive_service",
-"cat_text": "basic_category automotive_service taxonomy primary automotive_service hierarchy travel_and_transportation vehicle_service automotive_service alternates null",
-"alt_categories": [],
-"websites": [
-"https://seakinghouseboat.wixsite.com/seaking"
-],
-"phones": [
-"+971509771417"
-],
-"socials": [
-"https://www.facebook.com/467565390114201"
-],
-"address": "near WPA - World Padel Academy",
-"brand": null,
-"confidence": 0.513,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "9e4f61a1-b5aa-4ae8-80b9-a40279514554",
 "slug": "best-care-auto-repair-workshop-icad-i",
 "name": "Best Care Auto Repair Workshop",
@@ -10644,33 +10257,6 @@
 "address": "Mussafah, Sanayyah, M-2",
 "brand": null,
 "confidence": 0.875,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "7a861272-91b6-4f63-a1bd-657e2f4e4a25",
-"slug": "zakher-marine-icad-ii",
-"name": "Zakher Marine",
-"lat": 24.303318,
-"lon": 54.482834,
-"emirate": "Abu Dhabi Emirate",
-"city": "Abu Dhabi Industrial City",
-"area": "ICAD II",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+97125515151"
-],
-"socials": [
-"https://www.facebook.com/1850192791662556"
-],
-"address": "شارع 16 116",
-"brand": null,
-"confidence": 0.853,
 "sources": [
 "Overture",
 "meta"
@@ -11916,35 +11502,6 @@
 "address": "ABUDHABI MUSSAFAH 11",
 "brand": null,
 "confidence": 0.532,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "4fbdfd7f-e440-4cc2-9580-4807fd4199cc",
-"slug": "wave-craft-ship-repair-maintenance-m-37",
-"name": "Wave craft ship repair & Maintenance",
-"lat": 24.351109,
-"lon": 54.501312,
-"emirate": "Abu Dhabi Emirate",
-"city": "Musaffah",
-"area": "M 37",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.wavescraftboat.com/"
-],
-"phones": [
-"+971563880345"
-],
-"socials": [
-"https://www.facebook.com/1724648554434852"
-],
-"address": "شارع 37 73",
-"brand": null,
-"confidence": 0.507,
 "sources": [
 "Overture",
 "meta"
@@ -20918,35 +20475,6 @@
 ]
 },
 {
-"id": "f3c55894-1ed1-4ca7-a1d1-90b8f9bf091c",
-"slug": "hayaari-marine-musaffah",
-"name": "Hayaari Marine",
-"lat": 24.378254,
-"lon": 54.507637,
-"emirate": "Abu Dhabi Emirate",
-"city": "Musaffah",
-"area": "Musaffah",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.hayaarimarine.com/"
-],
-"phones": [
-"+97125546510"
-],
-"socials": [
-"https://www.facebook.com/462354510471336"
-],
-"address": "Mussafah Industrial",
-"brand": null,
-"confidence": 0.623,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "08128ea3-a20f-4c16-a85b-1d64cf85664b",
 "slug": "sam-halabi-honda-performance-musaffah",
 "name": "Sam Halabi Honda Performance",
@@ -24527,33 +24055,6 @@
 ]
 },
 {
-"id": "8070ead8-1cf5-4812-bc2d-9bfb78f670f2",
-"slug": "performance-hq-motors-sole-proprietorship-llc-musaffah",
-"name": "Performance HQ Motors – Sole Proprietorship LLC",
-"lat": 24.368893,
-"lon": 54.519215,
-"emirate": "Abu Dhabi Emirate",
-"city": "Musaffah",
-"area": "Musaffah",
-"category": "automotive_service",
-"cat_text": "basic_category automotive_service taxonomy primary auto_body_shop hierarchy travel_and_transportation vehicle_service automotive_service auto_body_shop alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+97126567602"
-],
-"socials": [
-"https://www.facebook.com/335877196286969"
-],
-"address": "Alfahim Building - 10th Street",
-"brand": null,
-"confidence": 0.433,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "3716efec-3edc-43df-921c-5c78271837ac",
 "slug": "futura-car-care-musaffah",
 "name": "Futura Car Care",
@@ -24822,35 +24323,6 @@
 "address": "MusaffahM-8",
 "brand": null,
 "confidence": 0.39,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "a9dd0fa2-ce3d-4e4a-9ae7-792e493afb33",
-"slug": "ace-marine-services-musaffah",
-"name": "Ace Marine Services",
-"lat": 24.379959,
-"lon": 54.47646,
-"emirate": "Abu Dhabi Emirate",
-"city": "Musaffah",
-"area": "Musaffah",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.acemarineteam.com/"
-],
-"phones": [
-"+971508643307"
-],
-"socials": [
-"https://www.facebook.com/101754025348414"
-],
-"address": "5 Al Miksar 2 St",
-"brand": null,
-"confidence": 0.386,
 "sources": [
 "Overture",
 "meta"
@@ -26895,35 +26367,6 @@
 ]
 },
 {
-"id": "3ac74eea-7ee9-4052-a809-f4916859a87f",
-"slug": "class-marine-headquarters-yas-island",
-"name": "Class Marine - Headquarters",
-"lat": 24.477013,
-"lon": 54.6096,
-"emirate": "Abu Dhabi Emirate",
-"city": "Abu Dhabi",
-"area": "Yas Island",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"https://www.classmarine.ae/"
-],
-"phones": [
-"+97126711147"
-],
-"socials": [
-"https://www.facebook.com/107429568454773"
-],
-"address": "Yas Marina Circuit",
-"brand": null,
-"confidence": 0.701,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "15f86269-96c4-4349-bd58-a537e0a2cd36",
 "slug": "superfix-auto-center-yas-island",
 "name": "Superfix Auto Center",
@@ -27003,35 +26446,6 @@
 "address": "Marina Grandstand - Yas Marina Circuit - opposite Ethara",
 "brand": null,
 "confidence": 0.253,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "6d686d84-0550-4dba-82af-e7444ad410c3",
-"slug": "yachtwize-yas-island",
-"name": "Yachtwize",
-"lat": 24.478399,
-"lon": 54.604179,
-"emirate": "Abu Dhabi Emirate",
-"city": "Abu Dhabi",
-"area": "Yas Island",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://linktr.ee/yachtwize"
-],
-"phones": [
-"+971501149793"
-],
-"socials": [
-"https://www.facebook.com/1226336280555670"
-],
-"address": "Yas island ",
-"brand": null,
-"confidence": 0.243,
 "sources": [
 "Overture",
 "meta"
@@ -27258,33 +26672,6 @@
 ]
 },
 {
-"id": "4fd21891-bcab-452a-83e3-91393b791cb4",
-"slug": "al-shalila-zayed-port",
-"name": "Al Shalila - الشليلة",
-"lat": 24.51343,
-"lon": 54.389908,
-"emirate": "Abu Dhabi Emirate",
-"city": "Abu Dhabi",
-"area": "Zayed Port",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+971588828893"
-],
-"socials": [
-"https://www.facebook.com/111150038452477"
-],
-"address": "Al Shalela Boat Service - ميناء زايد  ",
-"brand": null,
-"confidence": 0.784,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "e65ef3ed-7aef-4913-9030-8b517eabfe9c",
 "slug": "baba-g-sialkot-auto-repair-workahop-zayed-port",
 "name": "Baba G Sialkot Auto Repair Workahop",
@@ -27362,62 +26749,6 @@
 "address": "Ghurair Exchange BLDG. Amman Street , Industrial Area 2",
 "brand": null,
 "confidence": 0.65,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "2a2f7b67-3d66-4919-837f-f6799c433173",
-"slug": "borehan-marine-equipment-trading",
-"name": "Borehan Marine Equipment Trading",
-"lat": 25.418865,
-"lon": 55.446167,
-"emirate": "Ajman Emirate",
-"city": "Ajman Emirate",
-"area": null,
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+971555122362"
-],
-"socials": [
-"https://www.facebook.com/116846564733635"
-],
-"address": "- Al Bustanليوارة 1",
-"brand": null,
-"confidence": 0.609,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "d25d613c-7a73-431a-89e4-79a35d8dd1eb",
-"slug": "fisher-trading-ajman",
-"name": "Fisher Trading Ajman",
-"lat": 25.419048,
-"lon": 55.446461,
-"emirate": "Ajman Emirate",
-"city": "Ajman Emirate",
-"area": null,
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"https://www.fisherae.com/"
-],
-"phones": [
-"+971553137547"
-],
-"socials": [
-"https://www.facebook.com/118467905472088"
-],
-"address": "Muhammed - Muhammed Mohammed Salem Bu Khamis Street",
-"brand": null,
-"confidence": 0.508,
 "sources": [
 "Overture",
 "meta"
@@ -28829,35 +28160,6 @@
 "address": "Al Jurf Industrial 1, Behind China Mall",
 "brand": null,
 "confidence": 0.603,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "a9087150-be2d-438d-a516-69db97f0e401",
-"slug": "yacht-controller-middle-east-al-jerf",
-"name": "Yacht Controller - Middle East",
-"lat": 25.441246,
-"lon": 55.54052,
-"emirate": "Ajman Emirate",
-"city": "Ajman Emirate",
-"area": "Al Jerf",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.yachtcontroller.me/"
-],
-"phones": [
-"+97168832196"
-],
-"socials": [
-"https://www.facebook.com/107070907797775"
-],
-"address": "Warehouse 9, Al Jurf Industrial Area 2, Ajman",
-"brand": "Yacht Controller",
-"confidence": 0.598,
 "sources": [
 "Overture",
 "meta"
@@ -30501,35 +29803,6 @@
 ]
 },
 {
-"id": "5901533c-1d20-4082-9693-80dae6f085ce",
-"slug": "metal-mobility-general-trading-al-zawarah",
-"name": "Metal Mobility General Trading",
-"lat": 25.422516,
-"lon": 55.492096,
-"emirate": "Ajman Emirate",
-"city": "Ajman Emirate",
-"area": "Al Zawarah",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"https://statusmobility.com/"
-],
-"phones": [
-"+971585730206"
-],
-"socials": [
-"https://www.facebook.com/102103915734686"
-],
-"address": "A-0059-650 - Ajman Media City - Al Ittihad St",
-"brand": null,
-"confidence": 0.495,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "10bd5e4b-96d3-4b08-8df0-05a82d791b7e",
 "slug": "al-shaali-group-free-zone",
 "name": "Al Shaali Group",
@@ -30750,33 +30023,6 @@
 "address": "Al Ittihad St",
 "brand": null,
 "confidence": 0.674,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "5df2fb17-0251-499d-b0cf-eee9fdd9fdd8",
-"slug": "alrayan-boat-maintenace-meshairef",
-"name": "Alrayan Boat Maintenace",
-"lat": 25.402849,
-"lon": 55.466888,
-"emirate": "Ajman Emirate",
-"city": "Ajman Emirate",
-"area": "Meshairef",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+971563344143"
-],
-"socials": [
-"https://www.facebook.com/101694012694222"
-],
-"address": "مشيرف _عجمان _ الإمارات ",
-"brand": null,
-"confidence": 0.672,
 "sources": [
 "Overture",
 "meta"
@@ -34549,35 +33795,6 @@
 ]
 },
 {
-"id": "32a5cd96-ba67-429b-be0b-8ffd14b1962f",
-"slug": "nautical-marine-engineering-new-industrial",
-"name": "Nautical Marine Engineering",
-"lat": 25.379009,
-"lon": 55.490055,
-"emirate": "Ajman Emirate",
-"city": "Ajman Emirate",
-"area": "New Industrial",
-"category": "automotive_service",
-"cat_text": "basic_category automotive_service taxonomy primary automotive_repair hierarchy travel_and_transportation vehicle_service automotive_service automotive_repair alternates null",
-"alt_categories": [],
-"websites": [
-"https://www.google.com/url?sa=t&source=web&rct=j&url=http%3A%2F%2Fwww.nautical-marine.com%2F&ved=2ahUKEwi3jNSAkuvoAhVF8OAKHdBUCPYQ_BcwBXoECA4QJw&usg=AOvVaw2mlderz_wXsCw10cdvECuQ&cshid=1586978219706"
-],
-"phones": [
-"+97167430402"
-],
-"socials": [
-"https://www.facebook.com/106383791042338"
-],
-"address": "شارع عمرو بن العاص",
-"brand": null,
-"confidence": 0.247,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "b7187a2e-b0b2-4a15-b37e-0163b551a1ce",
 "slug": "al-rabab-car-wash-new-industrial",
 "name": "Al Rabab Car Wash",
@@ -36520,35 +35737,6 @@
 ]
 },
 {
-"id": "e7174597-f91b-4c03-950a-d37c729461b0",
-"slug": "marina-yachts",
-"name": "Marina Yachts",
-"lat": 25.112459,
-"lon": 55.188408,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": null,
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"www.marinayachts.ae"
-],
-"phones": [
-"+48297522866"
-],
-"socials": [
-"https://www.facebook.com/211649698957595"
-],
-"address": null,
-"brand": null,
-"confidence": 0.776,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "bfafca84-8cf9-41f4-839b-a4f5d92f1032",
 "slug": "crystal-shine",
 "name": "Crystal Shine",
@@ -37621,64 +36809,6 @@
 "address": "24293 85015, شارع 34أ 13",
 "brand": null,
 "confidence": 0.715,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "e8d195d5-76b9-4794-b7c9-d1087faac1e6",
-"slug": "venus-yachts",
-"name": "Venus Yachts",
-"lat": 25.07593,
-"lon": 55.140793,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": null,
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"https://www.venusyachts.ae/"
-],
-"phones": [
-"+971502891854"
-],
-"socials": [
-"https://www.facebook.com/104960754659875"
-],
-"address": " Dubai Marina",
-"brand": null,
-"confidence": 0.711,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "301df470-924c-4ffc-bdf1-2bf97dad584f",
-"slug": "luxury-sea-boats-llc",
-"name": "Luxury Sea Boats LLC",
-"lat": 25.171476,
-"lon": 55.242504,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": null,
-"category": "automotive_service",
-"cat_text": "basic_category automotive_service taxonomy primary automotive_service hierarchy travel_and_transportation vehicle_service automotive_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.luxuryseaboats.com/"
-],
-"phones": [
-"+971564663227"
-],
-"socials": [
-"https://www.facebook.com/327701797957525"
-],
-"address": "22881 85092, شارع الشيخ زايد",
-"brand": null,
-"confidence": 0.704,
 "sources": [
 "Overture",
 "meta"
@@ -41282,35 +40412,6 @@
 ]
 },
 {
-"id": "5ee6f226-d903-4d04-8613-c4dd966c795a",
-"slug": "avis-marine-equipment-llc-abu-hail",
-"name": "Avis Marine Equipment LLC",
-"lat": 25.285326,
-"lon": 55.328392,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Abu Hail",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.avismarine.com/"
-],
-"phones": [
-"+971501236590"
-],
-"socials": [
-"https://www.facebook.com/145576972272936"
-],
-"address": "205, Al Zarooni Building, Abu Hail Street, Hor Al Anz",
-"brand": null,
-"confidence": 0.586,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "07ec48ce-72c8-4e04-9cba-fa1a4fb3c9a1",
 "slug": "the-x-service-centre-abu-hail",
 "name": "The X Service Centre",
@@ -42975,149 +42076,6 @@
 ]
 },
 {
-"id": "7157c39d-54c1-4b40-beb9-347dd856f32a",
-"slug": "nanje-marine-service-al-jaddaf",
-"name": "Nanje Marine Service",
-"lat": 25.219782,
-"lon": 55.343857,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Jaddaf",
-"category": "automotive_service",
-"cat_text": "basic_category automotive_service taxonomy primary automotive_service hierarchy travel_and_transportation vehicle_service automotive_service alternates null",
-"alt_categories": [],
-"websites": [
-"https://nanjemarineservice.com/"
-],
-"phones": [
-"+971565022588"
-],
-"socials": [],
-"address": "Al Jaddaf, Al -Jaddaf",
-"brand": null,
-"confidence": 0.967,
-"sources": [
-"Microsoft",
-"Overture"
-]
-},
-{
-"id": "0f991f98-3b3b-479a-bf37-47e6642a537a",
-"slug": "sea-zone-uae-al-jaddaf",
-"name": "Sea Zone UAE",
-"lat": 25.210709,
-"lon": 55.334843,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Jaddaf",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.seazoneuae.com/"
-],
-"phones": [
-"+97143421007"
-],
-"socials": [
-"https://www.facebook.com/162226814408106"
-],
-"address": "DRYDOCKS - DY136",
-"brand": null,
-"confidence": 0.904,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "316d317a-2281-4471-b4b1-ea6b589d673f",
-"slug": "boat-master-marine-al-jaddaf",
-"name": "Boat Master Marine",
-"lat": 25.20713,
-"lon": 55.322529,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Jaddaf",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"https://www.boatmastermarine.com/"
-],
-"phones": [
-"+971552252291"
-],
-"socials": [
-"https://www.facebook.com/103023329128722"
-],
-"address": "BMM Ships Maintenance Services LLC, Shed No.2, OLD W/S 2(D-1),",
-"brand": null,
-"confidence": 0.888,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "99274f84-e73d-41d1-bf62-89b37ac3c466",
-"slug": "deep-ocean-marine-dubai-al-jaddaf",
-"name": "Deep Ocean Marine Dubai",
-"lat": 25.211342,
-"lon": 55.315533,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Jaddaf",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.deepoceanmarinedubai.com/"
-],
-"phones": [
-"+971553079961"
-],
-"socials": [
-"https://www.facebook.com/284651992412487"
-],
-"address": "Deep Ocean Marine Dubai",
-"brand": null,
-"confidence": 0.805,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "c2da9f0e-86ed-4ba6-b520-8b9ee5150aac",
-"slug": "deep-ocean-marine-dubai-al-jaddaf-59cd6",
-"name": "Deep Ocean Marine Dubai",
-"lat": 25.216356,
-"lon": 55.338531,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Jaddaf",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.deepoceanmarinedubai.com/"
-],
-"phones": [
-"+971553079961"
-],
-"socials": [
-"https://www.facebook.com/284651992412487"
-],
-"address": "Deep Ocean Marine Dubai",
-"brand": null,
-"confidence": 0.805,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "8b69da87-d3dc-454f-a527-45f5723ce91d",
 "slug": "emarat-autowash-al-jaddaf",
 "name": "Emarat Autowash",
@@ -43199,64 +42157,6 @@
 ]
 },
 {
-"id": "8426afc9-c364-4232-8edf-5ea88011e6bb",
-"slug": "erba-marine-al-jaddaf",
-"name": "Erba Marine",
-"lat": 25.221672,
-"lon": 55.323299,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Jaddaf",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"https://erbamarine.com/"
-],
-"phones": [
-"+971502076680"
-],
-"socials": [
-"https://www.facebook.com/100276738935924"
-],
-"address": "Office No. L04-011, Maritime Business Centre 2, Dubai Maritime City",
-"brand": null,
-"confidence": 0.718,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "e2ce7ff5-c575-4424-b152-7956e20059f7",
-"slug": "mazmarine-official-al-jaddaf",
-"name": "MAZmarine-official",
-"lat": 25.221672,
-"lon": 55.323299,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Jaddaf",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.mazmarine.ae/"
-],
-"phones": [
-"+971552585347"
-],
-"socials": [
-"https://www.facebook.com/102655917894802"
-],
-"address": "DY 3A ,Al Jaddaf",
-"brand": null,
-"confidence": 0.647,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "2d590ab5-c935-47f8-b11e-15b916c199c2",
 "slug": "kimmatic-aluminium-machinery-llc-al-jaddaf",
 "name": "Kimmatic Aluminium Machinery LLC",
@@ -43284,89 +42184,6 @@
 ]
 },
 {
-"id": "67099e5e-0af4-4d46-9f26-4136b4ea8b45",
-"slug": "conwy-marine-al-jaddaf",
-"name": "Conwy Marine",
-"lat": 25.21545,
-"lon": 55.338409,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Jaddaf",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+971522813137"
-],
-"socials": [
-"https://www.facebook.com/792171954138749"
-],
-"address": "32615 94180, شارع 65",
-"brand": null,
-"confidence": 0.638,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "883abd8b-05c8-4c98-9daa-6f72c8d05db1",
-"slug": "portofino-marine-services-al-jaddaf",
-"name": "Portofino Marine Services",
-"lat": 25.21273,
-"lon": 55.335472,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Jaddaf",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.portofinomarineservice.com/"
-],
-"phones": [
-"+971506946034"
-],
-"socials": [
-"https://www.facebook.com/107045126092105"
-],
-"address": "Al Jadaf 85",
-"brand": null,
-"confidence": 0.604,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "d14a4910-e613-4ce2-a36c-5db5c6bda901",
-"slug": "gumwood-interiors-llc-al-jaddaf",
-"name": "Gumwood Interiors LLC",
-"lat": 25.211723,
-"lon": 55.332684,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Jaddaf",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+97143243455"
-],
-"socials": [
-"https://www.facebook.com/248021138711071"
-],
-"address": "Po box 49709, Shed 153A",
-"brand": null,
-"confidence": 0.571,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "92405e3a-444e-4cd4-ba58-22131274afac",
 "slug": "al-madina-car-registration-services-dubai-al-jaddaf",
 "name": "Al Madina Car Registration Services - Dubai",
@@ -43388,143 +42205,6 @@
 "address": "Intl. City, Dubai",
 "brand": null,
 "confidence": 0.529,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "0b66418e-136b-41ff-ac6a-dd6ceae1bf70",
-"slug": "gama-ship-repairs-al-jaddaf",
-"name": "Gama Ship Repairs",
-"lat": 25.217867,
-"lon": 55.338608,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Jaddaf",
-"category": "automotive_service",
-"cat_text": "basic_category automotive_service taxonomy primary automotive_repair hierarchy travel_and_transportation vehicle_service automotive_service automotive_repair alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.gamamarine.com/"
-],
-"phones": [],
-"socials": [
-"https://www.facebook.com/474172322638992"
-],
-"address": null,
-"brand": null,
-"confidence": 0.463,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "93ca1520-4816-4703-8b62-a71ae4169764",
-"slug": "marine-eshop-uae-al-jaddaf",
-"name": "Marine eshop uae",
-"lat": 25.221672,
-"lon": 55.323299,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Jaddaf",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.marineeshop.com/"
-],
-"phones": [],
-"socials": [
-"https://www.facebook.com/109085474557205"
-],
-"address": "DY1,W1,Al Jadaf Dry docking yard, Dubai,UAE",
-"brand": null,
-"confidence": 0.445,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "90647290-c30a-438c-96ed-252feb811e0f",
-"slug": "hms-advanced-technical-services-al-jaddaf",
-"name": "HMS Advanced Technical Services",
-"lat": 25.2164,
-"lon": 55.334805,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Jaddaf",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://hmsglobal.ae/"
-],
-"phones": [
-"+97142941881"
-],
-"socials": [
-"https://www.facebook.com/107443315327653"
-],
-"address": "Jaddaf Drydock, DY 16",
-"brand": null,
-"confidence": 0.431,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "7b7a8107-81da-4356-a757-2c55ad4f3a4e",
-"slug": "rdi-ceylon-boats-building-al-jaddaf",
-"name": "RDI Ceylon Boats Building",
-"lat": 25.213993,
-"lon": 55.332142,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Jaddaf",
-"category": "automotive_service",
-"cat_text": "basic_category automotive_service taxonomy primary automotive_service hierarchy travel_and_transportation vehicle_service automotive_service alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+971568108088"
-],
-"socials": [
-"https://www.facebook.com/366649049867629"
-],
-"address": "",
-"brand": null,
-"confidence": 0.313,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "fb62ccee-7df9-44c6-b19f-c21c39558f46",
-"slug": "moon-island-marine-maintenance-al-jaddaf",
-"name": "Moon Island Marine Maintenance",
-"lat": 25.211214,
-"lon": 55.334557,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Jaddaf",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+971508088895"
-],
-"socials": [
-"https://www.facebook.com/656478150879358"
-],
-"address": "135A",
-"brand": null,
-"confidence": 0.293,
 "sources": [
 "Overture",
 "meta"
@@ -43582,33 +42262,6 @@
 "sources": [
 "Overture",
 "meta"
-]
-},
-{
-"id": "092242bf-dc77-44fa-850f-b3668e3a280a",
-"slug": "al-ghwasa-technical-equipment-trading-l-l-c-al-karama",
-"name": "Al Ghwasa Technical Equipment Trading L.L.C",
-"lat": 25.245142,
-"lon": 55.307384,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Karama",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.ghwasa.com/"
-],
-"phones": [
-"+97143968037"
-],
-"socials": [],
-"address": "Eastern Parallel Road, Business Bay - Down Town Dubai",
-"brand": null,
-"confidence": 0.85,
-"sources": [
-"Microsoft",
-"Overture"
 ]
 },
 {
@@ -43834,33 +42487,6 @@
 "address": "P.O Box 54371, Office 1517, 15th Floor Sky Lobby, Burjuman Business Tower, Al Mankhool, Dubai, UAE",
 "brand": null,
 "confidence": 0.531,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "3b8bb4dc-5670-45f9-af37-5f34fd8e53c0",
-"slug": "quat-alma-ships-and-boats-maintenance-services-al-karama",
-"name": "Quat Alma Ships and Boats Maintenance Services",
-"lat": 25.25131,
-"lon": 55.30862,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Karama",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+971525662177"
-],
-"socials": [
-"https://www.facebook.com/200057703993297"
-],
-"address": "Hamsah-A Building - Room:16/01, 3rd Floor, Shuraa Business Centre Ansar Gallery",
-"brand": null,
-"confidence": 0.526,
 "sources": [
 "Overture",
 "meta"
@@ -44473,33 +43099,6 @@
 "address": "Abu Baker Siddique 8 Street ",
 "brand": null,
 "confidence": 0.713,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "84017f9c-6a9a-41ab-a84c-9239e5c0ed8c",
-"slug": "sea-power-marine-services-llc-al-khabisi",
-"name": "Sea Power Marine Services LLC",
-"lat": 25.27108,
-"lon": 55.338913,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Khabisi",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.seapowerms.com/"
-],
-"phones": [],
-"socials": [
-"https://www.facebook.com/234075383341895"
-],
-"address": "32342 95894, شارع 17أ",
-"brand": null,
-"confidence": 0.707,
 "sources": [
 "Overture",
 "meta"
@@ -45781,64 +44380,6 @@
 ]
 },
 {
-"id": "cf9c4f7d-7705-479b-87ba-460546f671ee",
-"slug": "sea-bright-ship-management-and-operation-al-mina",
-"name": "Sea Bright Ship Management and Operation",
-"lat": 25.269684,
-"lon": 55.264446,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Mina",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.seabrightco.com/"
-],
-"phones": [
-"+97145684541"
-],
-"socials": [
-"https://www.facebook.com/137518126103788"
-],
-"address": "",
-"brand": null,
-"confidence": 0.935,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "b61aec39-fc19-479d-bd34-0b96549e884a",
-"slug": "trident-ships-and-boats-trading-fzco-al-mina",
-"name": "Trident Ships and Boats Trading FZCO",
-"lat": 25.271254,
-"lon": 55.262768,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Mina",
-"category": "automotive_service",
-"cat_text": "basic_category automotive_service taxonomy primary automotive_service hierarchy travel_and_transportation vehicle_service automotive_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.tridentgroup.ae/"
-],
-"phones": [
-"+97145754282"
-],
-"socials": [
-"https://www.facebook.com/103113149143457"
-],
-"address": "Shed 2",
-"brand": null,
-"confidence": 0.918,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "03a0db24-f2b5-48c2-afbd-1b7b5936575b",
 "slug": "bestline-autoworx-al-mina",
 "name": "Bestline Autoworx",
@@ -45862,35 +44403,6 @@
 "address": "25th street,al qusais",
 "brand": null,
 "confidence": 0.916,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "0e498037-99ef-4835-a5f7-827e85e0fbb1",
-"slug": "d3-marine-services-al-mina",
-"name": "D3 Marine Services",
-"lat": 25.263149,
-"lon": 55.265057,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Mina",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.d3marine.ae/"
-],
-"phones": [
-"+971568255535"
-],
-"socials": [
-"https://www.facebook.com/412403499192707"
-],
-"address": "W-129B - near Port Rashid",
-"brand": null,
-"confidence": 0.853,
 "sources": [
 "Overture",
 "meta"
@@ -45955,35 +44467,6 @@
 ]
 },
 {
-"id": "0454906c-3acf-4e2f-81da-8e7e0a0c6f4a",
-"slug": "nordmarin-llc-al-mina",
-"name": "Nordmarin LLC",
-"lat": 25.262583,
-"lon": 55.263908,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Mina",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.nordmarinuae.com/"
-],
-"phones": [
-"+97145135511"
-],
-"socials": [
-"https://www.facebook.com/311203703015976"
-],
-"address": "Workshop 105",
-"brand": null,
-"confidence": 0.815,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "2f25eadc-ef6b-4ed6-9db4-82ff178f6b2d",
 "slug": "highway-truck-general-trading-llc-al-mina",
 "name": "Highway Truck General Trading Llc",
@@ -46013,35 +44496,6 @@
 ]
 },
 {
-"id": "ada9fa04-7681-453b-850c-2af22cd6b654",
-"slug": "grandweld-shipyards-al-mina",
-"name": "Grandweld Shipyards",
-"lat": 25.265329,
-"lon": 55.264359,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Mina",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.grandweld.com/"
-],
-"phones": [
-"+97144270800"
-],
-"socials": [
-"https://www.facebook.com/1473637632865510"
-],
-"address": "Dubai Maritime City",
-"brand": null,
-"confidence": 0.759,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "54b66bb1-b753-4369-b44e-9aef16512238",
 "slug": "airwerks-al-mina",
 "name": "AirWerks",
@@ -46065,151 +44519,6 @@
 "address": "Airwerks Garage, 75 22nd St - Al Quoz",
 "brand": null,
 "confidence": 0.738,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "e1c0e06b-06c1-4fe2-b7e9-73c2c65e943f",
-"slug": "extreme-marine-uae-al-mina",
-"name": "Extreme Marine UAE",
-"lat": 25.252199,
-"lon": 55.279999,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Mina",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.extrememarine-me.com/"
-],
-"phones": [
-"+97148830777"
-],
-"socials": [
-"https://www.facebook.com/114659465226454"
-],
-"address": null,
-"brand": null,
-"confidence": 0.725,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "fdbb0ef6-ffee-4249-aa20-01d0e14f5cc7",
-"slug": "erba-marine-al-mina",
-"name": "Erba Marine",
-"lat": 25.261419,
-"lon": 55.267494,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Mina",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"https://erbamarine.com/"
-],
-"phones": [
-"+971502076680"
-],
-"socials": [
-"https://www.facebook.com/100276738935924"
-],
-"address": "Office No. L04-011, Maritime Business Centre 2, Dubai Maritime City",
-"brand": null,
-"confidence": 0.718,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "48a6604f-b83a-4351-831e-7810ca8a8c91",
-"slug": "kdu-marine-equipment-trading-and-maintenance-al-mina",
-"name": "KDU Marine Equipment Trading and Maintenance",
-"lat": 25.26952,
-"lon": 55.264153,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Mina",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.kduworld.com/"
-],
-"phones": [
-"+97144310836"
-],
-"socials": [
-"https://www.facebook.com/102685594998091"
-],
-"address": "WH #427",
-"brand": null,
-"confidence": 0.705,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "2d6e2051-84a0-40b4-bd71-8cce7c7a559f",
-"slug": "erba-marine-al-mina-12c65",
-"name": "Erba Marine",
-"lat": 25.261923,
-"lon": 55.281528,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Mina",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"https://erbamarine.com/"
-],
-"phones": [
-"+971502076680"
-],
-"socials": [
-"https://www.facebook.com/100276738935924"
-],
-"address": "Office No. L04-011, Maritime Business Centre 2, Dubai Maritime City",
-"brand": null,
-"confidence": 0.697,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "a416d0f0-3e82-472e-82fd-e409325e4313",
-"slug": "gulf-marine-tech-llc-al-mina",
-"name": "Gulf Marine Tech LLC",
-"lat": 25.267506,
-"lon": 55.265007,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Mina",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"https://www.gmtdubai.com/"
-],
-"phones": [
-"+97142405557"
-],
-"socials": [
-"https://www.facebook.com/334438916650549"
-],
-"address": "",
-"brand": null,
-"confidence": 0.693,
 "sources": [
 "Overture",
 "meta"
@@ -46268,93 +44577,6 @@
 "address": "28291 95853, شارع الخور",
 "brand": null,
 "confidence": 0.658,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "ca8ae30e-370a-4638-8521-685207a72a99",
-"slug": "d3-marine-al-mina",
-"name": "D3 Marine",
-"lat": 25.271669,
-"lon": 55.267639,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Mina",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.d3marine.ae/"
-],
-"phones": [
-"+97145645593"
-],
-"socials": [
-"https://www.facebook.com/2225945091051590"
-],
-"address": null,
-"brand": null,
-"confidence": 0.641,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "ac4ecdd3-de19-497c-8b59-c3d3b164192f",
-"slug": "inboard-marine-services-llc-al-mina",
-"name": "Inboard Marine Services LLC",
-"lat": 25.270569,
-"lon": 55.264938,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Mina",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"https://inboardmarineservices.com/"
-],
-"phones": [
-"+971552505111"
-],
-"socials": [
-"https://www.facebook.com/106841157352566"
-],
-"address": "W458",
-"brand": null,
-"confidence": 0.639,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "21f57b03-56ba-4289-96f5-9fdcbdcb4c61",
-"slug": "voyage-marine-automation-al-mina",
-"name": "Voyage Marine Automation",
-"lat": 25.262875,
-"lon": 55.264881,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Mina",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.industrytechstore.com/"
-],
-"phones": [
-"+97143638100"
-],
-"socials": [
-"https://www.facebook.com/111529017961545"
-],
-"address": "- شارع الميناء",
-"brand": null,
-"confidence": 0.62,
 "sources": [
 "Overture",
 "meta"
@@ -46477,120 +44699,6 @@
 ]
 },
 {
-"id": "56117056-3e67-4130-bc86-eb77fcbc2263",
-"slug": "anchor-marine-al-mina",
-"name": "Anchor Marine",
-"lat": 25.271942,
-"lon": 55.291183,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Mina",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.anchordxb.com/"
-],
-"phones": [
-"+97143463636"
-],
-"socials": [
-"https://www.facebook.com/417861001610113"
-],
-"address": "Port Rashid, Bur Dubai",
-"brand": null,
-"confidence": 0.551,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "ecddfa4e-5133-4ecb-b3be-5f9bb816a08c",
-"slug": "amit-engineering-al-mina",
-"name": "AMIT Engineering",
-"lat": 25.26223,
-"lon": 55.264828,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Mina",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"https://amit-engineering.com/"
-],
-"phones": [],
-"socials": [
-"https://www.facebook.com/138439326015370"
-],
-"address": "AMIT Engineering, W133, Dubai Maritime City,Dubai, UAE",
-"brand": null,
-"confidence": 0.54,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "d2cbaf89-5883-4da2-91f3-52a615201e51",
-"slug": "gfp-system-llc-al-mina",
-"name": "GFP System LLC",
-"lat": 25.274019,
-"lon": 55.265743,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Mina",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://gfpsystem.com/"
-],
-"phones": [
-"+97142776878"
-],
-"socials": [
-"https://www.facebook.com/115956061435311"
-],
-"address": "W369 Dubai Maritime City",
-"brand": null,
-"confidence": 0.534,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "5171af10-9414-4c17-99c0-8ccfdb6ba7d1",
-"slug": "prince-marine-services-al-mina",
-"name": "Prince Marine Services",
-"lat": 25.269846,
-"lon": 55.266037,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Mina",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.princemarineservices.com/"
-],
-"phones": [
-"+97145546214"
-],
-"socials": [
-"https://www.facebook.com/971782026266140"
-],
-"address": "P.O Box 1613 W-112",
-"brand": null,
-"confidence": 0.523,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "55710062-1841-421f-9eda-aa1c29a3ecc7",
 "slug": "arab-star-used-al-mina",
 "name": "Arab Star Used",
@@ -46612,35 +44720,6 @@
 "address": "𝑩𝒆𝒔𝒊𝒅𝒆 𝑨𝒍 𝒌𝒂𝒓𝒂𝒎𝒂 𝒄𝒆𝒏𝒕𝒓𝒆,𝑨𝑳 𝑲𝑨𝑹𝑨𝑴𝑨 𝑫𝒖𝒃𝒂𝒊",
 "brand": null,
 "confidence": 0.504,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "a1f7200d-c5b3-4631-9de6-6a4bc077493f",
-"slug": "yachts1-al-mina",
-"name": "Yachts1",
-"lat": 25.270721,
-"lon": 55.264194,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Mina",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.yachts1.com/"
-],
-"phones": [
-"+971509955700"
-],
-"socials": [
-"https://www.facebook.com/105959699116927"
-],
-"address": "Dubai Maritime City, Warehouse 6, Showroom No. 453, Dubai, United Arab Emirates",
-"brand": null,
-"confidence": 0.407,
 "sources": [
 "Overture",
 "meta"
@@ -46670,93 +44749,6 @@
 "address": "Umm Ramool, Rashidiya",
 "brand": null,
 "confidence": 0.29,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "852490aa-bea1-46de-94d9-fcbfb5d39baf",
-"slug": "emirates-yachting-services-al-mina",
-"name": "Emirates Yachting Services",
-"lat": 25.270533,
-"lon": 55.265182,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Mina",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"https://emiratesyachtingservices.com/"
-],
-"phones": [
-"+971552505111"
-],
-"socials": [
-"https://www.facebook.com/844525385418652"
-],
-"address": "Dubai Maritime City Workshop No 6 Shed no. 458",
-"brand": null,
-"confidence": 0.275,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "e7d18a9a-f630-4a42-9685-3fad8f92f67c",
-"slug": "al-mashal-marine-services-llc-al-mina",
-"name": "Al Mashal Marine Services LLC",
-"lat": 25.266716,
-"lon": 55.265316,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Mina",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"https://almashalmarine.com/"
-],
-"phones": [
-"+97142446972"
-],
-"socials": [
-"https://www.facebook.com/267240756483568"
-],
-"address": "FIB-W227",
-"brand": null,
-"confidence": 0.263,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "fcba96c2-5b9f-47c6-8d3a-6406c1587111",
-"slug": "quality-specialist-general-trading-llc-the-marine-supply-store-al-mina",
-"name": "Quality Specialist General Trading LLC - The Marine Supply Store",
-"lat": 25.262796,
-"lon": 55.267212,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Mina",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"https://x.com/infoqsgt"
-],
-"phones": [
-"+971529917427"
-],
-"socials": [
-"https://www.facebook.com/491250470743438"
-],
-"address": "Staff Accommodation Building - Shop No 3,4 - 5 1st Floor",
-"brand": null,
-"confidence": 0.248,
 "sources": [
 "Overture",
 "meta"
@@ -46840,35 +44832,6 @@
 "address": "Bridgstone QuickPit",
 "brand": null,
 "confidence": 0.608,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "86c2b83d-a700-4330-aa8d-53be9c31a5b6",
-"slug": "essa-marine-equipment-llc-dubai-al-mizhar",
-"name": "ESSA Marine Equipment LLC Dubai",
-"lat": 25.239639,
-"lon": 55.433399,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Mizhar",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.essamarine.com/"
-],
-"phones": [
-"+97142283520"
-],
-"socials": [
-"https://www.facebook.com/1653748411538814"
-],
-"address": "Street # 12B",
-"brand": null,
-"confidence": 0.531,
 "sources": [
 "Overture",
 "meta"
@@ -47174,35 +45137,6 @@
 "address": "4th St",
 "brand": null,
 "confidence": 0.866,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "296542ac-8ea3-4ef8-b2ee-bf3d6df09e83",
-"slug": "adamallys-llc-al-murar",
-"name": "Adamallys LLC",
-"lat": 25.275433,
-"lon": 55.310154,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Murar",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.adamallysgroup.com/"
-],
-"phones": [
-"+97142844848"
-],
-"socials": [
-"https://www.facebook.com/105261434634303"
-],
-"address": "Umm Ramool, Old Steel Mill Road, Street 5, ",
-"brand": null,
-"confidence": 0.844,
 "sources": [
 "Overture",
 "meta"
@@ -47649,35 +45583,6 @@
 "address": "Sharjah +971585590884",
 "brand": null,
 "confidence": 0.267,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "66f3c7ff-19b6-4449-a2ef-9375efaf69cc",
-"slug": "preserve-prospereo-auto-spare-parts-tr-llc-truck-trailer-heavy-equipme-al-nahda",
-"name": "Preserve Prospereo Auto Spare Parts Tr. Llc ( Truck, Trailer, Heavy Equipment, Marine Engine And York Spare Parts)",
-"lat": 25.287951,
-"lon": 55.365211,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Nahda",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary auto_parts_store hierarchy shopping specialty_store vehicle_parts_store auto_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.peepeeauto.com/"
-],
-"phones": [
-"+971564855702"
-],
-"socials": [
-"https://www.facebook.com/823215940876244"
-],
-"address": "Mai Tower",
-"brand": null,
-"confidence": 0.252,
 "sources": [
 "Overture",
 "meta"
@@ -56435,33 +54340,6 @@
 ]
 },
 {
-"id": "079d7af8-35f4-468c-a28a-55a7d5606d19",
-"slug": "icon-rocklear-auto-and-marine-coating-al-quoz-community",
-"name": "Icon Rocklear Auto and Marine Coating",
-"lat": 25.134859,
-"lon": 55.226471,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Quoz Community",
-"category": "automotive_service",
-"cat_text": "basic_category automotive_service taxonomy primary auto_restoration_service hierarchy travel_and_transportation vehicle_service automotive_service auto_restoration_service alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+971506924243"
-],
-"socials": [
-"https://www.facebook.com/109972491746055"
-],
-"address": "Al Marabea' St",
-"brand": null,
-"confidence": 0.812,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "20fbd171-eaef-4e2e-9091-0324aedaea78",
 "slug": "wheelsway-auto-workshop-l-l-c-al-quoz-community",
 "name": "Wheelsway Auto workshop L.L.C",
@@ -59506,35 +57384,6 @@
 ]
 },
 {
-"id": "ac9f658b-4520-4f79-a464-9074bb2f24d6",
-"slug": "binthani-marine-al-quoz-community",
-"name": "Binthani Marine",
-"lat": 25.137136,
-"lon": 55.256214,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Quoz Community",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.binthanimarine.com/"
-],
-"phones": [
-"+97142225000"
-],
-"socials": [
-"https://www.facebook.com/105449327494781"
-],
-"address": "24214 81270, شارع 26",
-"brand": null,
-"confidence": 0.75,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "042b8220-ad95-4123-ada7-771f55368bd3",
 "slug": "beverly-hills-auto-repair-garage-al-quoz-community",
 "name": "Beverly Hills Auto Repair Garage",
@@ -59672,35 +57521,6 @@
 "address": "20a st. Al Qouz industrial 3",
 "brand": null,
 "confidence": 0.743,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "bd7b1c7a-2717-48b4-b9bc-5dd08c138246",
-"slug": "corodex-marine-al-quoz-community",
-"name": "Corodex Marine",
-"lat": 25.129887,
-"lon": 55.220741,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Quoz Community",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.corodex-marine.com/"
-],
-"phones": [
-"+97143472164"
-],
-"socials": [
-"https://www.facebook.com/402131940240022"
-],
-"address": "- 11A Street",
-"brand": null,
-"confidence": 0.741,
 "sources": [
 "Overture",
 "meta"
@@ -61721,35 +59541,6 @@
 "address": "E18",
 "brand": null,
 "confidence": 0.672,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "ca9fc495-4fcc-4458-8f4f-301fd96a6b8c",
-"slug": "marine-surveyor-dubai-al-quoz-community",
-"name": "Marine Surveyor Dubai",
-"lat": 25.171177,
-"lon": 55.262413,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Quoz Community",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"https://www.marinesurveyordubai.com/"
-],
-"phones": [
-"+97144518060"
-],
-"socials": [
-"https://www.facebook.com/522320268561215"
-],
-"address": "806, The Citadel Tower, Business Bay",
-"brand": null,
-"confidence": 0.671,
 "sources": [
 "Overture",
 "meta"
@@ -67160,62 +64951,6 @@
 ]
 },
 {
-"id": "a935f720-2918-4f4b-b77b-ea56b1729402",
-"slug": "marine-agency-services-fzco-al-quoz-community",
-"name": "Marine Agency Services FZCO",
-"lat": 25.122326,
-"lon": 55.206802,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Quoz Community",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"https://mascrewmgmt.com/"
-],
-"phones": [],
-"socials": [
-"https://www.facebook.com/104855308994474"
-],
-"address": "Office no 101, Building A2, Dubai Digital Park, Dubai, United Arab Emirates ",
-"brand": null,
-"confidence": 0.528,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "8deeb0bd-5271-4ddd-93bd-7dbd31cb73b2",
-"slug": "360-general-trading-sole-proprietorship-llc-al-quoz-community",
-"name": "360 General Trading Sole-proprietorship LLC",
-"lat": 25.123831,
-"lon": 55.221554,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Quoz Community",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary auto_parts_store hierarchy shopping specialty_store vehicle_parts_store auto_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://360tradingllc.com/"
-],
-"phones": [
-"+971503005668"
-],
-"socials": [
-"https://www.facebook.com/103411712327456"
-],
-"address": "22",
-"brand": null,
-"confidence": 0.528,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "e222d1ae-5b72-46f6-b597-3f9f105eb0b6",
 "slug": "maxwax-car-detailing-house-al-quoz-community",
 "name": "Maxwax Car Detailing House",
@@ -67263,35 +64998,6 @@
 ],
 "address": "Dubai Alqouz ind 4 st26",
 "brand": null,
-"confidence": 0.527,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "625ab513-e524-43e1-8f46-4252c17a2942",
-"slug": "the-boathouse-llc-the-official-page-al-quoz-community",
-"name": "The Boathouse LLC - The Official Page",
-"lat": 25.11717,
-"lon": 55.215099,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Quoz Community",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.theboathouse.ae/"
-],
-"phones": [
-"+97143405152"
-],
-"socials": [
-"https://www.facebook.com/174433815921830"
-],
-"address": "3 B street, Al Quoz 1, Industrial 1",
-"brand": "The Boat House Palma Spain",
 "confidence": 0.527,
 "sources": [
 "Overture",
@@ -68170,35 +65876,6 @@
 "https://www.facebook.com/687530564440291"
 ],
 "address": "Warehouse #6 - 12 Street 20A",
-"brand": null,
-"confidence": 0.472,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "5ebe0cf6-f7d1-41fc-a906-923fe777b81a",
-"slug": "luxury-dessert-al-quoz-community",
-"name": "Luxury Dessert",
-"lat": 25.116768,
-"lon": 55.234123,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Quoz Community",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://services.tochat.be/n/971522143746"
-],
-"phones": [
-"+971522143746"
-],
-"socials": [
-"https://www.facebook.com/1664487443766633"
-],
-"address": "Al Quoz - Al Quoz Industrial Area 3 -د",
 "brand": null,
 "confidence": 0.472,
 "sources": [
@@ -70070,35 +67747,6 @@
 ]
 },
 {
-"id": "9a332daa-7e7a-4626-934b-d84bc214e114",
-"slug": "majestic-sbct-al-quoz-community",
-"name": "Majestic SBCT",
-"lat": 25.134939,
-"lon": 55.242119,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Quoz Community",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.marinedubai.com/"
-],
-"phones": [
-"+97143244313"
-],
-"socials": [
-"https://www.facebook.com/108896774734109"
-],
-"address": "22789 81044, شارع 12",
-"brand": null,
-"confidence": 0.26,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "983ff13f-29ec-4970-83a5-70a58aedd056",
 "slug": "serve-any-car-al-quoz-community",
 "name": "Serve Any Car",
@@ -70825,64 +68473,6 @@
 "address": "شارع 1 99",
 "brand": null,
 "confidence": 0.645,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "00bf741e-cd70-47ae-817a-18ebbdd3f6f2",
-"slug": "blessed-marine-services-al-qusais",
-"name": "Blessed Marine Services",
-"lat": 25.274286,
-"lon": 55.373013,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Qusais",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"https://www.blessedmarineservices.com/"
-],
-"phones": [
-"+971569960058"
-],
-"socials": [
-"https://www.facebook.com/110563051461064"
-],
-"address": "Address: WH-No-310 - Madinat Dubai Al Melaheyah - Dubai - United Arab Emirates",
-"brand": null,
-"confidence": 0.631,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "60a0bd40-bcb1-4a51-a41e-84311bd0488f",
-"slug": "blessed-marine-automation-al-qusais",
-"name": "Blessed Marine Automation",
-"lat": 25.274286,
-"lon": 55.373013,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Qusais",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"https://www.blessedmarineautomation.com/"
-],
-"phones": [
-"+971507120350"
-],
-"socials": [
-"https://www.facebook.com/110563051461064"
-],
-"address": " Al Fahidi Tower - 804 Al Mussallah Rd - near Central Mall - Al Hamriya,",
-"brand": null,
-"confidence": 0.63,
 "sources": [
 "Overture",
 "meta"
@@ -74494,35 +72084,6 @@
 ]
 },
 {
-"id": "4ed729ef-d744-465b-b649-3e894f104eae",
-"slug": "rmyk-marine-al-qusais-industrial-area",
-"name": "RMYK Marine",
-"lat": 25.282339,
-"lon": 55.386063,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Qusais Industrial Area",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.rmykmarine.com/"
-],
-"phones": [
-"+971543068220"
-],
-"socials": [
-"https://www.facebook.com/139002395964592"
-],
-"address": "37499 97189, شارع 1",
-"brand": null,
-"confidence": 0.425,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "10530fa8-9271-4470-817d-2eebf47ef74e",
 "slug": "markbti-auto-mechanical-repair-al-qusais-industrial-area",
 "name": "Markbti Auto Mechanical Repair",
@@ -74940,35 +72501,6 @@
 ]
 },
 {
-"id": "b7fa588c-d302-42d9-a832-d58d79cd7a2f",
-"slug": "extreme-marine-uae-al-raffa",
-"name": "Extreme Marine UAE",
-"lat": 25.249125,
-"lon": 55.284618,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Raffa",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.extrememarine-me.com/"
-],
-"phones": [
-"+97148830777"
-],
-"socials": [
-"https://www.facebook.com/114659465226454"
-],
-"address": null,
-"brand": null,
-"confidence": 0.751,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "8f8dd6c1-a741-4a73-ac32-b57244d0ba77",
 "slug": "moto-speed-uae-al-raffa",
 "name": "Moto Speed UAE",
@@ -75019,62 +72551,6 @@
 "address": null,
 "brand": null,
 "confidence": 0.53,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "b314787c-1bec-4fa9-b8f0-307f432f7f4f",
-"slug": "al-aneed-marine-and-fishing-equipment-al-ras",
-"name": "Al Aneed Marine and Fishing Equipment",
-"lat": 25.267355,
-"lon": 55.293404,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Ras",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+97142258327"
-],
-"socials": [
-"https://www.facebook.com/194266137095933"
-],
-"address": "Building - Shop - 2 Al Ahmadiya St - beside Al Ras Post Office",
-"brand": null,
-"confidence": 0.948,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "d4fb3f59-7f7f-4c17-8b70-a6a947f06362",
-"slug": "al-marfaa-marine-equipments-al-ras",
-"name": "Al Marfaa Marine Equipments",
-"lat": 25.267401,
-"lon": 55.293606,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Ras",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"https://almarfaamarine.com/"
-],
-"phones": [
-"+971526934980"
-],
-"socials": [
-"https://www.facebook.com/101028508525482"
-],
-"address": "شارع الخور 8",
-"brand": null,
-"confidence": 0.732,
 "sources": [
 "Overture",
 "meta"
@@ -75585,31 +73061,6 @@
 "address": "دو, شارع مستشفى آل مكتوم 89",
 "brand": null,
 "confidence": 0.722,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "7fa554b9-4482-4e59-ac7c-03aa204632a4",
-"slug": "dubai-creek-abraa-al-rigga",
-"name": "Dubai Creek Abraa!",
-"lat": 25.267509,
-"lon": 55.303532,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Rigga",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [],
-"socials": [
-"https://www.facebook.com/304929939536308"
-],
-"address": null,
-"brand": null,
-"confidence": 0.717,
 "sources": [
 "Overture",
 "meta"
@@ -76823,35 +74274,6 @@
 ]
 },
 {
-"id": "66276b20-4298-474b-a93a-c95d41b37311",
-"slug": "marine-services-one-al-souk-al-kabeer",
-"name": "Marine Services One",
-"lat": 25.263254,
-"lon": 55.293594,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Souk Al Kabeer",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"https://ms1.ae/"
-],
-"phones": [
-"+97143243061"
-],
-"socials": [
-"https://www.facebook.com/114825997784047"
-],
-"address": "DY Warehouse 31, Al Jaddaf Dry Dock, Al Jaddaf, Dubai, UAE ",
-"brand": null,
-"confidence": 0.658,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "181c22c3-9aa8-4f94-bcd8-283aa89564b3",
 "slug": "dent-tech-auto-services-al-souk-al-kabeer",
 "name": "Dent Tech Auto Services",
@@ -77013,33 +74435,6 @@
 "sources": [
 "Overture",
 "meta"
-]
-},
-{
-"id": "84fb506b-2789-4911-b243-358dd5ef4dce",
-"slug": "miller-marine-al-sufouh",
-"name": "Miller Marine",
-"lat": 25.090031,
-"lon": 55.152611,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Sufouh",
-"category": "automotive_service",
-"cat_text": "basic_category automotive_service taxonomy primary automotive_service hierarchy travel_and_transportation vehicle_service automotive_service alternates null",
-"alt_categories": [],
-"websites": [
-"https://www.miller-marine.org/?utm_medium=GMB&utm_source=GMB&utm_campaign=GMBDubai"
-],
-"phones": [
-"+447342997932"
-],
-"socials": [],
-"address": "38th Floor, Media One Hotel - Office Tower, Dubai Media City",
-"brand": null,
-"confidence": 0.85,
-"sources": [
-"Microsoft",
-"Overture"
 ]
 },
 {
@@ -77800,35 +75195,6 @@
 "address": "AW Rostamani Head Office, Deira",
 "brand": null,
 "confidence": 0.642,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "2ceea821-3884-4eda-b95d-4684c5156d7d",
-"slug": "atlas-maritime-co-llc-al-wasl",
-"name": "Atlas Maritime Co LLC",
-"lat": 25.20113,
-"lon": 55.267349,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Al Wasl",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.atlasmaritimetrading.com/"
-],
-"phones": [
-"+97143328242"
-],
-"socials": [
-"https://www.facebook.com/109449284785859"
-],
-"address": "City Tower 2, Sheikh Zayed Road",
-"brand": null,
-"confidence": 0.587,
 "sources": [
 "Overture",
 "meta"
@@ -78675,64 +76041,6 @@
 ]
 },
 {
-"id": "79b7838d-a6be-4b1a-b821-4b3c888942dc",
-"slug": "al-zanabaq-ship-management-business-bay-c8287",
-"name": "Al Zanabaq Ship Management",
-"lat": 25.192671,
-"lon": 55.286858,
-"emirate": "Dubai Emirate",
-"city": "Business Bay",
-"area": "Business Bay",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.alzanabaq.com/"
-],
-"phones": [
-"+971585337011"
-],
-"socials": [
-"https://www.facebook.com/159575091170772"
-],
-"address": "20th Floor - Binary Tower - Business Bay - Dubai - UAE",
-"brand": null,
-"confidence": 0.697,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "9ed4f139-e658-4872-aed3-9a6a55c61edd",
-"slug": "al-zanabaq-ship-management-business-bay",
-"name": "Al Zanabaq Ship Management",
-"lat": 25.185535,
-"lon": 55.285374,
-"emirate": "Dubai Emirate",
-"city": "Business Bay",
-"area": "Business Bay",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.alzanabaq.com/"
-],
-"phones": [
-"+971585337011"
-],
-"socials": [
-"https://www.facebook.com/159575091170772"
-],
-"address": "20th Floor - Binary Tower - Business Bay - Dubai - UAE",
-"brand": null,
-"confidence": 0.687,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "1dfd7f50-8545-4633-bc30-849e043db2ef",
 "slug": "petrozo-energy-group-business-bay",
 "name": "Petrozo Energy Group",
@@ -79158,35 +76466,6 @@
 ]
 },
 {
-"id": "a9cdba60-b500-4596-a3f2-941a88232a7b",
-"slug": "elektro-marine-llc-business-bay",
-"name": "Elektro Marine LLC",
-"lat": 25.187382,
-"lon": 55.266762,
-"emirate": "Dubai Emirate",
-"city": "Business Bay",
-"area": "Business Bay",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"https://elektromarine.com/"
-],
-"phones": [
-"+971585251242"
-],
-"socials": [
-"https://www.facebook.com/1211222605410795"
-],
-"address": "The Binary By Omniyat - Office 2013-0109",
-"brand": null,
-"confidence": 0.257,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "fd84f1a4-176b-4edd-acca-232cfda3d066",
 "slug": "royal-detailers-business-bay",
 "name": "Royal Detailers",
@@ -79600,35 +76879,6 @@
 "address": "sheikh Zayed Road , JLT , Tower 16L",
 "brand": null,
 "confidence": 0.831,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "758a44a8-255c-4d73-8f1d-d4467dcb18ba",
-"slug": "deep-ocean-marine-dubai-downtown-dubai",
-"name": "Deep Ocean Marine Dubai",
-"lat": 25.199659,
-"lon": 55.273956,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Downtown Dubai",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.deepoceanmarinedubai.com/"
-],
-"phones": [
-"+971553079961"
-],
-"socials": [
-"https://www.facebook.com/284651992412487"
-],
-"address": "Deep Ocean Marine Dubai",
-"brand": null,
-"confidence": 0.768,
 "sources": [
 "Overture",
 "meta"
@@ -80485,33 +77735,6 @@
 ]
 },
 {
-"id": "c958db9a-327f-464c-b3f6-a8a2330c4146",
-"slug": "katerina-downtown-dubai",
-"name": "Katerina",
-"lat": 25.196589,
-"lon": 55.275196,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Downtown Dubai",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"https://instagram.com/katyamurray_"
-],
-"phones": [],
-"socials": [
-"https://www.facebook.com/107085144226873"
-],
-"address": null,
-"brand": null,
-"confidence": 0.056,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "0318f526-ca5c-40f9-bfc8-2e9bf5ab74f0",
 "slug": "lexus-service-center-al-badia-dubai-festival-city",
 "name": "Lexus Service Center Al Badia",
@@ -81214,35 +78437,6 @@
 ]
 },
 {
-"id": "ebe9e00b-1ed8-439e-b9f4-b9b0df7e26c8",
-"slug": "elcome-international-llc-dubai-investment-park-1",
-"name": "Elcome International LLC",
-"lat": 24.981047,
-"lon": 55.172863,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Dubai Investment Park 1",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://elcome.com/"
-],
-"phones": [
-"+97148121333"
-],
-"socials": [
-"https://www.facebook.com/113073555382247"
-],
-"address": "Investments Park Phase 1 Plot 598-1121 Makani No. 15599 64075 Dubai",
-"brand": "Elcome International LLC",
-"confidence": 0.995,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "06235c5c-a90f-40d5-b0e1-ab9f92b5a540",
 "slug": "power-house-auto-garage-dubai-investment-park-1",
 "name": "Power House Auto Garage",
@@ -81641,35 +78835,6 @@
 "sources": [
 "Foursquare",
 "Overture"
-]
-},
-{
-"id": "044d30cf-c4fe-4d35-93cb-4266d869afeb",
-"slug": "north-west-marine-dubai-investment-park-1",
-"name": "North West Marine",
-"lat": 24.990705,
-"lon": 55.154205,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Dubai Investment Park 1",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"https://nw-marine.com/"
-],
-"phones": [
-"+97148867111"
-],
-"socials": [
-"https://www.facebook.com/135992553133808"
-],
-"address": "Fab warehouse facility gate 7 building 23 unit 1A Street 2",
-"brand": null,
-"confidence": 0.77,
-"sources": [
-"Overture",
-"meta"
 ]
 },
 {
@@ -84609,35 +81774,6 @@
 ]
 },
 {
-"id": "4955ccfa-12b8-4607-9946-0fc905287b68",
-"slug": "viceroy-ship-spare-parts-ship-chandlers-llc-dubai-media-city-2",
-"name": "Viceroy Ship Spare Parts & Ship Chandlers LLC",
-"lat": 25.094183,
-"lon": 55.169682,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Dubai Media City 2",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.viceroyshipchandlers.com/"
-],
-"phones": [
-"+97142590373"
-],
-"socials": [
-"https://www.facebook.com/964604230294906"
-],
-"address": "Al Nakheel Street Deira",
-"brand": null,
-"confidence": 0.644,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "8b71789d-f744-4738-b8d2-cb9ef7089ad1",
 "slug": "giga-car-wash-dubai-media-city-2",
 "name": "Giga Car Wash",
@@ -86660,35 +83796,6 @@
 ]
 },
 {
-"id": "7009f249-ea92-4a2a-8e92-88378ca6bd6c",
-"slug": "xtl-marine-l-l-c-jabal-ali",
-"name": "XTL Marine L.L.C",
-"lat": 24.990356,
-"lon": 55.125809,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Jabal Ali",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"https://xtlmarine.ae/"
-],
-"phones": [
-"+971504593613"
-],
-"socials": [
-"https://www.facebook.com/1576421989281418"
-],
-"address": "Alshaali Warehouse No. 8 - Jabel Ali Industrial First",
-"brand": null,
-"confidence": 0.627,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "e2387902-218d-4f37-9cce-81ba72c8c6f0",
 "slug": "accurate-auto-mechanical-works-llc-jabal-ali",
 "name": "Accurate auto mechanical works. LLC",
@@ -87332,62 +84439,6 @@
 ]
 },
 {
-"id": "4c231318-3fc9-4ca2-b135-8bdf6f7410cc",
-"slug": "bush-noble-international-yacht-brokerage-jabal-ali-1",
-"name": "Bush & Noble International Yacht Brokerage",
-"lat": 25.024237,
-"lon": 55.16045,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Jabal Ali 1",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.bushandnoble.com/"
-],
-"phones": [
-"+971523238557"
-],
-"socials": [
-"https://www.facebook.com/285163371592998"
-],
-"address": "Office 106, Ibn Battuta Gate",
-"brand": null,
-"confidence": 0.572,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "c4736f0f-dedd-4edd-9690-2a8355047a08",
-"slug": "aqua-marina-dubai-jabal-ali-1",
-"name": "Aqua Marina Dubai",
-"lat": 25.059937,
-"lon": 55.134521,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Jabal Ali 1",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+971561223904"
-],
-"socials": [
-"https://www.facebook.com/132531709950031"
-],
-"address": "DMCC Jewellery and Gemplex - Al Jamayel St",
-"brand": null,
-"confidence": 0.558,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "6aa37d4b-e7c7-4e10-a0bd-455dddb1684a",
 "slug": "carossa-dz-jabal-ali-1",
 "name": "Carossa Dz",
@@ -87770,35 +84821,6 @@
 ]
 },
 {
-"id": "a2398c9d-db8f-45bd-a8d5-8dbf7990012d",
-"slug": "bluefine-ship-boats-services-llc-jumeirah",
-"name": "Bluefine Ship&Boats Services LLc",
-"lat": 25.184355,
-"lon": 55.236897,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Jumeirah",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.bluefineuae.com/"
-],
-"phones": [
-"+971554403346"
-],
-"socials": [
-"https://www.facebook.com/1424981924420458"
-],
-"address": "Dubai Internation City RV04- Russia",
-"brand": null,
-"confidence": 0.6,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "ef32ec41-e627-46c8-874c-d9d6c6b4e4f7",
 "slug": "tirrent-global-jumeirah",
 "name": "Tirrent Global",
@@ -87969,35 +84991,6 @@
 ]
 },
 {
-"id": "17354f60-493e-477d-87ea-60af7dafd4dd",
-"slug": "vs-yachts-jumeirah-lakes-towers",
-"name": "VS YACHTS",
-"lat": 25.074646,
-"lon": 55.143131,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Jumeirah Lakes Towers",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"https://www.venusyachts.ae/"
-],
-"phones": [
-"+971505983657"
-],
-"socials": [
-"https://www.facebook.com/104960754659875"
-],
-"address": "Cluster O",
-"brand": null,
-"confidence": 0.709,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "ec477866-7d65-4ac1-9c07-f1836495ec34",
 "slug": "shax-service-centre-jumeirah-lakes-towers",
 "name": "Shax Service Centre",
@@ -88050,35 +85043,6 @@
 "address": "Jumeirah lake towers",
 "brand": null,
 "confidence": 0.566,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "aa7d1644-6956-4bd2-a737-98d3856278f1",
-"slug": "orion-maritime-dmcc-jumeirah-lakes-towers",
-"name": "Orion Maritime DMCC",
-"lat": 25.072351,
-"lon": 55.142479,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Jumeirah Lakes Towers",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.orionmar.net/"
-],
-"phones": [
-"+971564040800"
-],
-"socials": [
-"https://www.facebook.com/100800282544281"
-],
-"address": "DMCC, HDS Tower - 1906 - Cluster F",
-"brand": null,
-"confidence": 0.562,
 "sources": [
 "Overture",
 "meta"
@@ -90426,35 +87390,6 @@
 ]
 },
 {
-"id": "befdb114-a8e5-4c6f-8a4a-27f91377b939",
-"slug": "royal-marine-trading-llc-naif",
-"name": "Royal Marine Trading LLC",
-"lat": 25.272038,
-"lon": 55.309879,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Naif",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.royalmarinetrading.com/"
-],
-"phones": [
-"+97142523972"
-],
-"socials": [
-"https://www.facebook.com/145868049340558"
-],
-"address": "Shop no. 3 - Al Nakhal Rd - opposite OYO California Hotel",
-"brand": null,
-"confidence": 0.93,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "e09d3476-0e82-441f-a98a-0875aec66066",
 "slug": "mathews-tyres-naif",
 "name": "Mathews Tyres",
@@ -90621,35 +87556,6 @@
 "address": "Al Habtoor Building Bur Dubai - 22 A St",
 "brand": null,
 "confidence": 0.899,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "22774fd6-df48-4738-9d3b-dfb383cb839a",
-"slug": "akbar-traders-llc-naif",
-"name": "Akbar Traders LLC",
-"lat": 25.269533,
-"lon": 55.304295,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Naif",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.akbartraders.com/"
-],
-"phones": [
-"+97142284378"
-],
-"socials": [
-"https://www.facebook.com/112048405491994"
-],
-"address": "NASER AL MANA BUILDING",
-"brand": null,
-"confidence": 0.898,
 "sources": [
 "Overture",
 "meta"
@@ -91154,33 +88060,6 @@
 "address": "5C-F, 5th FLOOR, HAMARAIN CENTRE",
 "brand": null,
 "confidence": 0.816,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "5a7ab2cb-b1df-425a-b4f2-f07612d46f12",
-"slug": "sina-international-general-trading-naif",
-"name": "Sina International General Trading",
-"lat": 25.274143,
-"lon": 55.309742,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Naif",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+97142503345"
-],
-"socials": [
-"https://www.facebook.com/804954069891215"
-],
-"address": "Mohammed al Ghaizi Bldg, Street 12",
-"brand": null,
-"confidence": 0.806,
 "sources": [
 "Overture",
 "meta"
@@ -92035,35 +88914,6 @@
 ]
 },
 {
-"id": "62f6b4ef-971c-488d-bb37-8e7b57de7405",
-"slug": "darwish-ali-hassan-ship-and-boat-spare-parts-naif",
-"name": "Darwish Ali Hassan Ship and Boat Spare Parts",
-"lat": 25.270613,
-"lon": 55.305836,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Naif",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"https://www.dahmarine.com/"
-],
-"phones": [
-"+97142286534"
-],
-"socials": [
-"https://www.facebook.com/113493380202639"
-],
-"address": "Al Burj St",
-"brand": null,
-"confidence": 0.657,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "4a14ade2-22da-484b-ad8e-d47fc72238f2",
 "slug": "star-phoenix-auto-spare-parts-naif",
 "name": "Star Phoenix Auto Spare Parts",
@@ -92116,35 +88966,6 @@
 "address": "شارع هور العنز 48",
 "brand": null,
 "confidence": 0.652,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "476e70d7-9cd6-4561-ac4a-8118e8aee1d2",
-"slug": "noor-al-mishqat-ship-spare-parts-trading-naif",
-"name": "Noor Al Mishqat Ship Spare Parts Trading",
-"lat": 25.272326,
-"lon": 55.308987,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Naif",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.namshipspare.com/"
-],
-"phones": [
-"+97142324172"
-],
-"socials": [
-"https://www.facebook.com/105340935547306"
-],
-"address": "14 12 St",
-"brand": null,
-"confidence": 0.65,
 "sources": [
 "Overture",
 "meta"
@@ -93520,35 +90341,6 @@
 ]
 },
 {
-"id": "31960f48-3712-4545-9787-9bd7ca3da835",
-"slug": "popular-filter-trading-llc-think-filter-industrial-marine-heavy-duty-f-naif",
-"name": "Popular Filter Trading LLC | THINK FILTER | Industrial Marine & Heavy Duty Filters | Deira",
-"lat": 25.270773,
-"lon": 55.309994,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Naif",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary auto_parts_store hierarchy shopping specialty_store vehicle_parts_store auto_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"https://www.tiktok.com/@ahmedalharirifilters"
-],
-"phones": [
-"+971568877251"
-],
-"socials": [
-"https://www.facebook.com/1262121863657009"
-],
-"address": "Metro Station - near Baniyas",
-"brand": null,
-"confidence": 0.277,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "39f325e5-2936-44de-bdf3-03344be9a791",
 "slug": "khyber-ali-auto-spare-parts-logistics-naif",
 "name": "Khyber Ali Auto Spare Parts & Logistics",
@@ -93937,35 +90729,6 @@
 ]
 },
 {
-"id": "1e434156-2f26-488f-b347-7c2bb402ee9c",
-"slug": "rgt-marine-llc-persia-cluster",
-"name": "RGT Marine LLC",
-"lat": 25.159555,
-"lon": 55.40897,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Persia Cluster",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"https://www.rakesh-marine.com/"
-],
-"phones": [
-"+97143244856"
-],
-"socials": [
-"https://www.facebook.com/165421973656746"
-],
-"address": "N11 PERSIA CLUSTER, SHOP S11",
-"brand": null,
-"confidence": 0.907,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "d85ee122-841e-4b87-94df-14a82d0b00e3",
 "slug": "king-shocks-uae-persia-cluster",
 "name": "King Shocks UAE",
@@ -94265,35 +91028,6 @@
 "address": "Al Ahli Driving Center - Al Qouz Head Office Al Quoz, Industrial 4 Street No 19A Road No 318",
 "brand": null,
 "confidence": 0.714,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "82dfdc74-619a-44a0-be8e-e84fa9379436",
-"slug": "blue-line-gates-marine-services-port-saeed",
-"name": "Blue Line Gates Marine Services",
-"lat": 25.260542,
-"lon": 55.332783,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Port Saeed",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.bluelinegates-store.com/"
-],
-"phones": [
-"+971504407327"
-],
-"socials": [
-"https://www.facebook.com/104948002127581"
-],
-"address": "28633 94813, شارع المصلى 7",
-"brand": null,
-"confidence": 0.713,
 "sources": [
 "Overture",
 "meta"
@@ -98414,35 +95148,6 @@
 ]
 },
 {
-"id": "8b3190dd-f7ab-4276-bfe3-43a01b7dfbb3",
-"slug": "marine-planet-russia-cluster",
-"name": "Marine Planet",
-"lat": 25.170166,
-"lon": 55.401913,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Russia Cluster",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"https://www.instagram.com/marine_eshop_uae/?__pwa=1#"
-],
-"phones": [
-"+97145462621"
-],
-"socials": [
-"https://www.facebook.com/267680577213020"
-],
-"address": "Drydocking Yard - DY1 W1",
-"brand": null,
-"confidence": 0.659,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "b7664f93-a21f-4204-9718-bcb0b9af52a3",
 "slug": "just-a-minute-repairing-services-russia-cluster",
 "name": "Just a Minute Repairing Services",
@@ -98636,35 +95341,6 @@
 "address": "Plot no. 5310276, Saih Shuaib 2, Roundabout 3, DIC",
 "brand": null,
 "confidence": 0.659,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "db75bd7c-8eca-46d5-91d7-79a0989d7560",
-"slug": "sitech-gulf-marine-saih-shuaib-3",
-"name": "Sitech Gulf Marine",
-"lat": 24.832952,
-"lon": 55.076397,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Saih Shuaib 3",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.sitechgulf.com/products/marine-solutions/"
-],
-"phones": [
-"+97144597240"
-],
-"socials": [
-"https://www.facebook.com/108799247742215"
-],
-"address": "PO Box 1170, Plot No. 532-8361, Saih Shuaib 3",
-"brand": null,
-"confidence": 0.766,
 "sources": [
 "Overture",
 "meta"
@@ -98979,35 +95655,6 @@
 "address": "2403, Al Moosa Tower-2, Sheikh Zayed Road",
 "brand": null,
 "confidence": 0.607,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "639706a3-9110-4571-9218-e36e0ba06acc",
-"slug": "atlas-maritime-co-llc-sheikh-zayed-road",
-"name": "Atlas Maritime Co LLC",
-"lat": 25.23004,
-"lon": 55.287113,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Sheikh Zayed Road",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.atlasmaritimetrading.com/"
-],
-"phones": [
-"+97143328242"
-],
-"socials": [
-"https://www.facebook.com/109449284785859"
-],
-"address": "شارع الشيخ زايد 2",
-"brand": null,
-"confidence": 0.59,
 "sources": [
 "Overture",
 "meta"
@@ -99537,31 +96184,6 @@
 "sources": [
 "Foursquare",
 "Overture"
-]
-},
-{
-"id": "ec3c8fc7-9b66-4624-90de-02d4ac7c95f6",
-"slug": "al-garhoud-rta-marine-maintenance-center-umm-hurair",
-"name": "Al Garhoud RTA Marine Maintenance Center",
-"lat": 25.232115,
-"lon": 55.336002,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Umm Hurair",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [],
-"socials": [
-"https://www.facebook.com/2099769633599611"
-],
-"address": "E11",
-"brand": null,
-"confidence": 0.654,
-"sources": [
-"Overture",
-"meta"
 ]
 },
 {
@@ -100571,35 +97193,6 @@
 "address": "Umm Ramool 5th street ",
 "brand": null,
 "confidence": 0.848,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "f0c254a2-3358-4d01-8399-8a5100599ec8",
-"slug": "adamallys-llc-umm-ramool",
-"name": "Adamallys LLC",
-"lat": 25.231689,
-"lon": 55.37698,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Umm Ramool",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.adamallysgroup.com/"
-],
-"phones": [
-"+97142844848"
-],
-"socials": [
-"https://www.facebook.com/105261434634303"
-],
-"address": "Umm Ramool, Old Steel Mill Road, Street 5, ",
-"brand": null,
-"confidence": 0.844,
 "sources": [
 "Overture",
 "meta"
@@ -101834,35 +98427,6 @@
 ]
 },
 {
-"id": "e7988d42-c222-4e88-ac93-cf2fff37c30d",
-"slug": "boat-trailer-and-boat-canopy-dubai-united-arab-emirates-umm-ramool",
-"name": "Boat Trailer and Boat Canopy , Dubai , United Arab Emirates",
-"lat": 25.230951,
-"lon": 55.375416,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Umm Ramool",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"https://boatcanopytraileruae.com/"
-],
-"phones": [
-"+971558327329"
-],
-"socials": [
-"https://www.facebook.com/104143362334167"
-],
-"address": "New industrial Area 1",
-"brand": null,
-"confidence": 0.665,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "bccc0141-b9fa-4e30-8daa-b77499dd6309",
 "slug": "yellow-line-auto-repairing-umm-ramool",
 "name": "Yellow Line Auto Repairing",
@@ -102716,35 +99280,6 @@
 "address": "Opp. Abuhail Restuarant ,UMM RAMOOL",
 "brand": null,
 "confidence": 0.559,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "d797745e-2232-458d-b3c8-efda74ba5780",
-"slug": "profen-general-trading-llc-umm-ramool",
-"name": "Profen General Trading LLC",
-"lat": 25.236921,
-"lon": 55.36911,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Umm Ramool",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.profenuae.com/"
-],
-"phones": [
-"+971554751874"
-],
-"socials": [
-"https://www.facebook.com/167567040398145"
-],
-"address": null,
-"brand": null,
-"confidence": 0.553,
 "sources": [
 "Overture",
 "meta"
@@ -104351,31 +100886,6 @@
 ]
 },
 {
-"id": "0d34f6f9-b96d-475d-81a4-5a2cb9027033",
-"slug": "luxury-group-yachts-watersports-restaurant-umm-suqeim",
-"name": "Luxury Group - Yachts, Watersports, Restaurant",
-"lat": 25.13513,
-"lon": 55.188923,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Umm Suqeim",
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [],
-"socials": [
-"https://www.facebook.com/951389455070523"
-],
-"address": "Jumeirah 5 Marina, Umm Suqeim 2 ",
-"brand": null,
-"confidence": 0.621,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "ff2efa3e-a63e-4d1d-8f7c-57c88f2d32ce",
 "slug": "supreme-motor-truck-parts-llc-umm-suqeim",
 "name": "Supreme Motor Truck Parts LLC",
@@ -104737,33 +101247,6 @@
 "address": "Al Quoz Industrial Area 2 ",
 "brand": null,
 "confidence": 0.581,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "805c33ab-617a-4976-a86c-ba8e59281e7d",
-"slug": "rdi-boats-building-zabeel",
-"name": "RDI Boats Building",
-"lat": 25.200676,
-"lon": 55.285519,
-"emirate": "Dubai Emirate",
-"city": "Dubai Emirate",
-"area": "Zabeel",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+971521588918"
-],
-"socials": [
-"https://www.facebook.com/264076143455196"
-],
-"address": "T38, Jeddaf  ",
-"brand": null,
-"confidence": 0.539,
 "sources": [
 "Overture",
 "meta"
@@ -105428,33 +101911,6 @@
 ]
 },
 {
-"id": "854e7239-08af-4f42-9d51-47e06a7c79d4",
-"slug": "fujairah-marine-services-trading-co-llc-at-port-of-fujairah",
-"name": "Fujairah Marine Services & Trading Co. Llc At Port Of Fujairah",
-"lat": 25.170744,
-"lon": 56.355392,
-"emirate": "Fujairah Emirate",
-"city": "Fujairah City",
-"area": null,
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"fujamar.com"
-],
-"phones": [],
-"socials": [
-"https://www.facebook.com/262852800429339"
-],
-"address": "Inside Port of Fujairah",
-"brand": null,
-"confidence": 0.76,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "9dff0bab-af7a-40c1-b315-20246c76d558",
 "slug": "jamal-murad-al-balooshi-auto-accessories",
 "name": "Jamal Murad Al Balooshi Auto Accessories",
@@ -106094,33 +102550,6 @@
 ]
 },
 {
-"id": "17ca3345-957f-4311-94b2-cb59d324adcd",
-"slug": "dourosteel-engineering-llc",
-"name": "DouroSteel Engineering LLC",
-"lat": 25.171494,
-"lon": 56.355038,
-"emirate": "Fujairah Emirate",
-"city": "Fujairah City",
-"area": null,
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+97192281961"
-],
-"socials": [
-"https://www.facebook.com/101135949190446"
-],
-"address": null,
-"brand": null,
-"confidence": 0.44,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "3294c490-9150-4234-ab78-ebc4bfa916bd",
 "slug": "sd-fujairah",
 "name": "SD - Fujairah",
@@ -106196,64 +102625,6 @@
 "address": "‮شارع الشيخ خليفة بن زايد, اصفي الفجيرة, الإمارات العربية المتحدة‬",
 "brand": null,
 "confidence": 0.371,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "a1f39d74-5ae1-4c5e-97a4-9da552d85870",
-"slug": "royal-marine-boat-service-fujairah",
-"name": "Royal Marine Boat Service Fujairah",
-"lat": 25.101442,
-"lon": 56.358479,
-"emirate": "Fujairah Emirate",
-"city": "Fujairah City",
-"area": null,
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"https://royalmarinefuj.com/"
-],
-"phones": [
-"+971503924055"
-],
-"socials": [
-"https://www.facebook.com/211808455339594"
-],
-"address": "Town Center",
-"brand": null,
-"confidence": 0.324,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "c0a0af63-7ce1-4659-91c3-22e81765a5b2",
-"slug": "elektro-marine-fujairah",
-"name": "Elektro Marine Fujairah",
-"lat": 25.105488,
-"lon": 56.287846,
-"emirate": "Fujairah Emirate",
-"city": "Al Heel",
-"area": null,
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"https://elektromarine.com/"
-],
-"phones": [
-"+971585251242"
-],
-"socials": [
-"https://www.facebook.com/1211222605410795"
-],
-"address": "Warehouse 3 - 4, Plot 61H2, Block I, Al Hail Industrial Area, Fujairah, UAE",
-"brand": null,
-"confidence": 0.265,
 "sources": [
 "Overture",
 "meta"
@@ -107298,35 +103669,6 @@
 "address": "رأس الخيمة ",
 "brand": null,
 "confidence": 0.665,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "b884bb28-5bf1-4d12-8283-c6124724d98f",
-"slug": "western-auto-and-marine-al-hamra-industrial-area",
-"name": "Western Auto And Marine",
-"lat": 25.649139,
-"lon": 55.785259,
-"emirate": "Ras al-Khaimah Emirate",
-"city": "Ras al-Khaimah Emirate",
-"area": "Al Hamra Industrial Area",
-"category": "automotive_service",
-"cat_text": "basic_category automotive_service taxonomy primary automotive_service hierarchy travel_and_transportation vehicle_service automotive_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.wam-uae.com/"
-],
-"phones": [
-"+971567442244"
-],
-"socials": [
-"https://www.facebook.com/1274373149090633"
-],
-"address": "شارع المرجان 6",
-"brand": null,
-"confidence": 0.255,
 "sources": [
 "Overture",
 "meta"
@@ -111470,35 +107812,6 @@
 ]
 },
 {
-"id": "666abe5e-bf90-4aba-aac8-d9bf51881938",
-"slug": "aimms-oil-and-gas-equipment-inspection-and-maintance-llc",
-"name": "AIMMS oil and gas equipment inspection and maintance llc",
-"lat": 25.36904,
-"lon": 55.395939,
-"emirate": "Sharjah Emirate",
-"city": "Sharjah",
-"area": null,
-"category": "vehicle_service",
-"cat_text": "basic_category vehicle_service taxonomy primary boat_service hierarchy travel_and_transportation vehicle_service boat_service alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.aimmsgroup.com/"
-],
-"phones": [
-"+971507538369"
-],
-"socials": [
-"https://www.facebook.com/111551377694283"
-],
-"address": "شارع الشرق 700",
-"brand": null,
-"confidence": 0.612,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "df921042-a402-40bf-bce1-2877adf7a6d8",
 "slug": "garage-36973",
 "name": "جنوب امريكا لتجارة السيارات المستعملة",
@@ -113386,35 +109699,6 @@
 "address": "AXCL GULF FZC",
 "brand": null,
 "confidence": 0.618,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "c2704304-2c19-43c8-a45b-36a8f917b684",
-"slug": "trinity-maritime-marine-consultants-al-hamriya",
-"name": "Trinity Maritime - Marine Consultants",
-"lat": 25.461779,
-"lon": 55.504181,
-"emirate": "Sharjah Emirate",
-"city": "Al Hamriyah",
-"area": "Al Hamriya",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.trinitymaritime.com/services"
-],
-"phones": [
-"+971505587383"
-],
-"socials": [
-"https://www.facebook.com/445852145496203"
-],
-"address": "Hamriya Free Zone",
-"brand": null,
-"confidence": 0.582,
 "sources": [
 "Overture",
 "meta"
@@ -116994,35 +113278,6 @@
 ]
 },
 {
-"id": "4bd16460-eab5-4632-9581-f5f4a53392ff",
-"slug": "exalto-emirates-llc-albade-i",
-"name": "Exalto Emirates LLC",
-"lat": 25.254793,
-"lon": 55.519718,
-"emirate": "Sharjah Emirate",
-"city": "Sharjah",
-"area": "Albade'i",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.exalto-emirates.com/"
-],
-"phones": [
-"+97165453366"
-],
-"socials": [
-"https://www.facebook.com/499476933442412"
-],
-"address": "Kalba Road - Maleha St",
-"brand": null,
-"confidence": 0.949,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "a36ffa69-2b58-4e81-8033-02f3d0560b71",
 "slug": "sma-motorcycle-accessories-albade-i",
 "name": "SMA Motorcycle Accessories",
@@ -119658,35 +115913,6 @@
 "address": "22 St",
 "brand": null,
 "confidence": 0.842,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "277f7fad-a79a-4b54-a933-d75f935dc5ff",
-"slug": "shams-al-zahra-trading-industrial-area",
-"name": "Shams Al Zahra Trading",
-"lat": 25.319748,
-"lon": 55.405327,
-"emirate": "Sharjah Emirate",
-"city": "Sharjah",
-"area": "Industrial Area",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.shamsalzahratrading.com/"
-],
-"phones": [
-"+97165425177"
-],
-"socials": [
-"https://www.facebook.com/1201431139973852"
-],
-"address": "Unnamed Road",
-"brand": null,
-"confidence": 0.838,
 "sources": [
 "Overture",
 "meta"
@@ -127230,33 +123456,6 @@
 ]
 },
 {
-"id": "417cb381-92bc-4f9e-8232-338b2d9bd5a3",
-"slug": "five-stars-electrical-and-mechanical-equipment-industrial-area",
-"name": "Five Stars Electrical and Mechanical Equipment",
-"lat": 25.300579,
-"lon": 55.427792,
-"emirate": "Sharjah Emirate",
-"city": "Sharjah",
-"area": "Industrial Area",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+97165354215"
-],
-"socials": [
-"https://www.facebook.com/946543662113436"
-],
-"address": "Industrial Area 11, 4th industrial street, Behind Al Astourah Auto Seats Upholestry",
-"brand": null,
-"confidence": 0.594,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "2bc0706d-ca95-4f0a-bfae-3a4bb67b1605",
 "slug": "srilankan-auto-maintenance-industrial-area",
 "name": "SriLankan Auto Maintenance",
@@ -130687,35 +126886,6 @@
 ]
 },
 {
-"id": "eabbe64a-0f0e-44d8-a7fd-b384c463c4b9",
-"slug": "al-ghail-marine-industrial-area",
-"name": "Al Ghail Marine",
-"lat": 25.282721,
-"lon": 55.448345,
-"emirate": "Sharjah Emirate",
-"city": "Sharjah",
-"area": "Industrial Area",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.alghailmarine.com/"
-],
-"phones": [
-"+97165677427"
-],
-"socials": [
-"https://www.facebook.com/2039702489587400"
-],
-"address": null,
-"brand": null,
-"confidence": 0.525,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
 "id": "e76f0cb1-27dd-4f3e-b6f0-678e131d320b",
 "slug": "garage-industrial-area",
 "name": "ابو وجيه لبيع قطع غيار السيارات",
@@ -130957,33 +127127,6 @@
 "address": "صناعية 4  الشارقة شارع BMW خلف شارع الاول",
 "brand": null,
 "confidence": 0.523,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "51d40838-057a-4437-8395-48c40017d70e",
-"slug": "rukn-al-al-badyah-auto-maintenance-workship-industrial-area",
-"name": "Rukn Al Al Badyah Auto Maintenance Workship",
-"lat": 25.303492,
-"lon": 55.392479,
-"emirate": "Sharjah Emirate",
-"city": "Sharjah",
-"area": "Industrial Area",
-"category": "automotive_service",
-"cat_text": "basic_category automotive_service taxonomy primary automotive_repair hierarchy travel_and_transportation vehicle_service automotive_service automotive_repair alternates null",
-"alt_categories": [],
-"websites": [],
-"phones": [
-"+971508096833"
-],
-"socials": [
-"https://www.facebook.com/109018563941412"
-],
-"address": null,
-"brand": null,
-"confidence": 0.521,
 "sources": [
 "Overture",
 "meta"
@@ -131594,35 +127737,6 @@
 "address": "Industrial area 2",
 "brand": null,
 "confidence": 0.487,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "5da82d1e-da06-4b95-b32f-6592e87bedd3",
-"slug": "techno-marine-equipment-services-industrial-area",
-"name": "Techno Marine Equipment Services",
-"lat": 25.295216,
-"lon": 55.433796,
-"emirate": "Sharjah Emirate",
-"city": "Sharjah",
-"area": "Industrial Area",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.technomarineuae.com/"
-],
-"phones": [
-"+97165354777"
-],
-"socials": [
-"https://www.facebook.com/216444952526"
-],
-"address": "",
-"brand": null,
-"confidence": 0.483,
 "sources": [
 "Overture",
 "meta"
@@ -135568,33 +131682,6 @@
 ]
 },
 {
-"id": "99c419d9-02c1-460f-b225-7db62017d8bf",
-"slug": "marine-power-international-fzc-sharjah-international-airport",
-"name": "Marine Power International FZC",
-"lat": 25.346865,
-"lon": 55.486595,
-"emirate": "Sharjah Emirate",
-"city": "Sharjah",
-"area": "Sharjah International Airport",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"http://www.mpifzc.com/"
-],
-"phones": [
-"+97165579130"
-],
-"socials": [],
-"address": "Q4/070 , S.A.I.F. ZONE, Sharjah, U.A.E.",
-"brand": null,
-"confidence": 0.85,
-"sources": [
-"Microsoft",
-"Overture"
-]
-},
-{
 "id": "316ac3a4-7ad7-45b8-b2d7-524f7e848794",
 "slug": "universal-business-link-fzc-sharjah-international-airport",
 "name": "Universal Business Link FZC",
@@ -136643,35 +132730,6 @@
 "address": null,
 "brand": null,
 "confidence": 0.395,
-"sources": [
-"Overture",
-"meta"
-]
-},
-{
-"id": "615f9b10-b683-4e31-99da-eab6d2755a17",
-"slug": "mazuzee-umm-al-quwain-airport",
-"name": "Mazuzee",
-"lat": 25.560322,
-"lon": 55.671162,
-"emirate": "Umm al-Quwain Emirate",
-"city": "Umm al-Quwain Emirate",
-"area": "Umm Al Quwain Airport",
-"category": "vehicle_parts_store",
-"cat_text": "basic_category vehicle_parts_store taxonomy primary boat_parts_store hierarchy shopping specialty_store vehicle_parts_store boat_parts_store alternates null",
-"alt_categories": [],
-"websites": [
-"https://www.mazuzee.com/"
-],
-"phones": [
-"+97167672111"
-],
-"socials": [
-"https://www.facebook.com/106066967760773"
-],
-"address": "Plot No. 5 & 6, Block No. 5, New Industrial Area, Umm Al Thoub",
-"brand": null,
-"confidence": 0.955,
 "sources": [
 "Overture",
 "meta"
