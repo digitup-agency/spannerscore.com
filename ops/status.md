@@ -8,7 +8,7 @@ _Updated 2026-12-04_
 
 ## Waiting on owner
 - [x] Domain spannerscore.com registered at VHosting (23 EUR) — DNS to point to Cloudflare
-- [ ] Cloudflare Pages: connect repo digitup-agency/spannerscore.com (build `node build.mjs`, output `dist`, env SITE_URL)
+- [x] Cloudflare Pages project "spannerscore" live (spannerscore.pages.dev), custom domain spannerscore.com initializing
 - [ ] DataForSEO account + secrets DATAFORSEO_LOGIN / DATAFORSEO_PASSWORD
 
 ## Next (Claude)
