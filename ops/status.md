@@ -2,10 +2,12 @@
 _Updated 2026-12-04_
 
 ## Done
+- Overture extraction live: ~4.9k UAE automotive businesses, 2.5k Dubai. Stage 1 = 437 indexable URLs (Dubai only).
+- Expense sheet in Drive: SpannerScore - Spese
 - Repo scaffold: static generator, Overture extraction workflow, DataForSEO keyword workflow, project rules (CLAUDE.md).
 
 ## Waiting on owner
-- [ ] Register spannerscore.com on Cloudflare
+- [x] Domain spannerscore.com registered at VHosting (23 EUR) — DNS to point to Cloudflare
 - [ ] Cloudflare Pages: connect repo digitup-agency/spannerscore.com (build `node build.mjs`, output `dist`, env SITE_URL)
 - [ ] DataForSEO account + secrets DATAFORSEO_LOGIN / DATAFORSEO_PASSWORD
 

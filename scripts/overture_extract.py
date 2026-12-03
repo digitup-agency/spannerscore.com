@@ -22,9 +22,9 @@ INCLUDE = re.compile(
     re.I,
 )
 OK_BASIC = {"automotive_service", "vehicle_service", "vehicle_parts_store", "automotive_repair", "car_wash"}
-NAME_EXCLUDE = re.compile(r"rent[ -]?a[ -]?car|car rental|rental|leasing|showroom|used cars|motors trading|real estate|cargo|shipping|freight", re.I)
+NAME_EXCLUDE = re.compile(r"boat|marine|ship|yacht|rent[ -]?a[ -]?car|car rental|rental|leasing|showroom|used cars|motors trading|real estate|cargo|shipping|freight", re.I)
 EXCLUDE = re.compile(
-    r"parking|rental|rent[_ ]a|car[_ ]?dealer|dealership|used[_ ]?car|gas[_ ]?station|fuel|petrol|driving[_ ]?school|taxi|limo|"
+    r"boat|marine|parking|rental|rent[_ ]a|car[_ ]?dealer|dealership|used[_ ]?car|gas[_ ]?station|fuel|petrol|driving[_ ]?school|taxi|limo|"
     r"car[_ ]?sharing|charging[_ ]?station|ev[_ ]?charg|insurance|bank|hotel|restaurant|cafe",
     re.I,
 )
