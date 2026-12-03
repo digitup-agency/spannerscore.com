@@ -34,7 +34,7 @@ const EMIRATES = { "دبي": "Dubai", "أبو ظبي": "Abu Dhabi", "ابوظب�
 const slug = (s) => (s || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const cityName = (g) => {
-  const e = EMIRATES[(g.emirate || "").trim()] || (g.emirate || "").replace(/^(emirate of)\s+/i, "").trim();
+  const e = EMIRATES[(g.emirate || "").trim()] || (g.emirate || "").replace(/^(emirate of)\s+/i, "").replace(/\s+emirate$/i, "").replace("Ras al-Khaimah", "Ras Al Khaimah").replace("Umm al-Quwain", "Umm Al Quwain").trim();
   return /^[\x00-\x7F]+$/.test(e) && e ? e : "UAE";
 };
 
@@ -79,7 +79,7 @@ function page({ url, title, desc, body, index = true, crumbs = [], jsonld = [] }
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${canon}">
 <meta name="robots" content="${index ? "index,follow" : "noindex,follow"}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canon}"><meta property="og:site_name" content="SpannerScore">
 <style>${CSS}</style>${ld}</head><body>
-<header><div class="wrap bar"><a class="logo" href="/">Spanner<span>Score</span></a><nav><a href="/dubai/">Dubai</a><a href="/abu-dhabi/">Abu Dhabi</a><a href="/sharjah/">Sharjah</a><a href="/for-garages/">For garages</a></nav></div></header>
+<header><div class="wrap bar"><a class="logo" href="/">Spanner<span>Score</span></a><nav><a href="/dubai/">Dubai</a><a href="/abu-dhabi/">Abu Dhabi</a><a href="/for-garages/">For garages</a></nav></div></header>
 <main class="wrap">${crumbHtml}${body}</main>
 <footer><div class="wrap"><p>SpannerScore — independent directory of garages and car services in the UAE. Listings are compiled from open map data and checked by our team; always call the garage to confirm prices and opening hours.</p>
 <p><a href="/about/">About</a> · <a href="/how-we-list/">How we list garages</a> · <a href="/for-garages/">Claim or correct a listing</a> · <a href="/privacy/">Privacy</a> · <a href="/data-sources/">Data sources</a></p></div></footer></body></html>`;
@@ -92,6 +92,11 @@ function write(url, html, index) {
   fs.writeFileSync(file, html);
   if (index) written.push(url);
 }
+
+// Stage cap: keep only the most complete listings indexable (CLAUDE.md: 500 URLs per stage)
+const CAP = Number(process.env.INDEX_CAP || 380);
+const score = (g) => (g.phones?.length ? 2 : 0) + (g.websites?.length ? 2 : 0) + (g.address ? 1 : 0) + (g.confidence || 0) * 2;
+garages.filter((g) => g.indexable).sort((a, b) => score(b) - score(a)).forEach((g, i) => { if (i >= CAP) g.indexable = false; });
 
 const card = (g) => `<div class="card"><h3><a href="/garage/${g.slug}/">${esc(g.name)}</a></h3>
 <p>${esc(g.area || g.cityName)}${g.category ? " · " + esc(String(g.category).replace(/_/g, " ")) : ""}</p>
