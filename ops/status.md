@@ -6,10 +6,15 @@ _Updated 2026-12-04_
 - Expense sheet in Drive: SpannerScore - Spese
 - Repo scaffold: static generator, Overture extraction workflow, DataForSEO keyword workflow, project rules (CLAUDE.md).
 
+- Domain: www→apex 301 redirect rule, Always Use HTTPS on, all 4 variants resolve to https://spannerscore.com
+- GSC meta verification tag deployed (owner to click Verify)
+- Keyword sheet in Drive: SpannerScore - Ricerca parole chiave UAE
+- Insight: 'near me' + '[service] dubai' carry the volume; area x service queries ~0 volume -> keep area pages for long tail/AI, prioritise city x service pages
+
 ## Waiting on owner
 - [x] Domain spannerscore.com registered at VHosting (23 EUR) — DNS to point to Cloudflare
 - [x] Cloudflare Pages project "spannerscore" live (spannerscore.pages.dev), custom domain spannerscore.com initializing
-- [ ] DataForSEO account + secrets DATAFORSEO_LOGIN / DATAFORSEO_PASSWORD
+- [x] DataForSEO secrets set; first run OK (800 kw, cost $0.09)
 
 ## Next (Claude)
 1. Check Overture run output (data/overture_summary.json); tune include/exclude filters; QA 50 listings.
