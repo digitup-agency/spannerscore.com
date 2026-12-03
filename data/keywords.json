@@ -1,0 +1,5602 @@
+[
+{
+"keyword": "car wash near me",
+"search_volume": 135000,
+"cpc": 0.47,
+"competition": "MEDIUM",
+"competition_index": 47
+},
+{
+"keyword": "tyre shop near me",
+"search_volume": 27100,
+"cpc": 1.37,
+"competition": "HIGH",
+"competition_index": 70
+},
+{
+"keyword": "garage near me",
+"search_volume": 14800,
+"cpc": 1.98,
+"competition": "MEDIUM",
+"competition_index": 62
+},
+{
+"keyword": "tyres near me",
+"search_volume": 8100,
+"cpc": 0.81,
+"competition": "LOW",
+"competition_index": 27
+},
+{
+"keyword": "car repair near me",
+"search_volume": 6600,
+"cpc": 3.73,
+"competition": "HIGH",
+"competition_index": 67
+},
+{
+"keyword": "car ac repair near me",
+"search_volume": 4400,
+"cpc": 6.25,
+"competition": "MEDIUM",
+"competition_index": 64
+},
+{
+"keyword": "oil change near me",
+"search_volume": 3600,
+"cpc": 2.69,
+"competition": "HIGH",
+"competition_index": 71
+},
+{
+"keyword": "car service near me",
+"search_volume": 2900,
+"cpc": 3.19,
+"competition": "HIGH",
+"competition_index": 70
+},
+{
+"keyword": "car tinting near me",
+"search_volume": 2900,
+"cpc": 4.1,
+"competition": "HIGH",
+"competition_index": 72
+},
+{
+"keyword": "auto repair near me",
+"search_volume": 2400,
+"cpc": 2.8,
+"competition": "MEDIUM",
+"competition_index": 64
+},
+{
+"keyword": "tyre shop dubai",
+"search_volume": 2400,
+"cpc": 2.49,
+"competition": "MEDIUM",
+"competition_index": 49
+},
+{
+"keyword": "wheel alignment near me",
+"search_volume": 2400,
+"cpc": 1.61,
+"competition": "HIGH",
+"competition_index": 80
+},
+{
+"keyword": "car wash dubai",
+"search_volume": 1900,
+"cpc": 2.96,
+"competition": "HIGH",
+"competition_index": 75
+},
+{
+"keyword": "car wash sharjah",
+"search_volume": 1900,
+"cpc": 0.82,
+"competition": "LOW",
+"competition_index": 31
+},
+{
+"keyword": "tyres dubai",
+"search_volume": 1900,
+"cpc": 2.98,
+"competition": "HIGH",
+"competition_index": 100
+},
+{
+"keyword": "car tinting dubai",
+"search_volume": 1600,
+"cpc": 8.33,
+"competition": "HIGH",
+"competition_index": 78
+},
+{
+"keyword": "garage dubai",
+"search_volume": 1600,
+"cpc": 6.3,
+"competition": "MEDIUM",
+"competition_index": 48
+},
+{
+"keyword": "window tinting dubai",
+"search_volume": 1600,
+"cpc": 8.33,
+"competition": "HIGH",
+"competition_index": 78
+},
+{
+"keyword": "car detailing near me",
+"search_volume": 1300,
+"cpc": 2.61,
+"competition": "HIGH",
+"competition_index": 76
+},
+{
+"keyword": "car polish near me",
+"search_volume": 1300,
+"cpc": 2.22,
+"competition": "HIGH",
+"competition_index": 84
+},
+{
+"keyword": "car service dubai",
+"search_volume": 1300,
+"cpc": 8.07,
+"competition": "MEDIUM",
+"competition_index": 63
+},
+{
+"keyword": "window tinting near me",
+"search_volume": 1300,
+"cpc": 4.67,
+"competition": "HIGH",
+"competition_index": 75
+},
+{
+"keyword": "car battery replacement dubai",
+"search_volume": 1000,
+"cpc": 22.14,
+"competition": "HIGH",
+"competition_index": 83
+},
+{
+"keyword": "car detailing dubai",
+"search_volume": 1000,
+"cpc": 6.17,
+"competition": "HIGH",
+"competition_index": 81
+},
+{
+"keyword": "car repair dubai",
+"search_volume": 1000,
+"cpc": 9.85,
+"competition": "MEDIUM",
+"competition_index": 46
+},
+{
+"keyword": "car wash abu dhabi",
+"search_volume": 1000,
+"cpc": 1.92,
+"competition": "MEDIUM",
+"competition_index": 63
+},
+{
+"keyword": "tyre shop sharjah",
+"search_volume": 1000,
+"cpc": 0.96,
+"competition": "HIGH",
+"competition_index": 82
+},
+{
+"keyword": "garage sharjah",
+"search_volume": 880,
+"cpc": 1.57,
+"competition": "LOW",
+"competition_index": 29
+},
+{
+"keyword": "tyres sharjah",
+"search_volume": 880,
+"cpc": 1.07,
+"competition": "HIGH",
+"competition_index": 74
+},
+{
+"keyword": "car battery replacement near me",
+"search_volume": 720,
+"cpc": 14.14,
+"competition": "MEDIUM",
+"competition_index": 53
+},
+{
+"keyword": "car wash ajman",
+"search_volume": 720,
+"cpc": 0.58,
+"competition": "LOW",
+"competition_index": 22
+},
+{
+"keyword": "ppf near me",
+"search_volume": 720,
+"cpc": 3.98,
+"competition": "HIGH",
+"competition_index": 69
+},
+{
+"keyword": "car service center near me",
+"search_volume": 590,
+"cpc": 2.99,
+"competition": "HIGH",
+"competition_index": 71
+},
+{
+"keyword": "car service sharjah",
+"search_volume": 590,
+"cpc": 1.97,
+"competition": "LOW",
+"competition_index": 27
+},
+{
+"keyword": "garage abu dhabi",
+"search_volume": 590,
+"cpc": 1.46,
+"competition": "LOW",
+"competition_index": 31
+},
+{
+"keyword": "tyres abu dhabi",
+"search_volume": 590,
+"cpc": 1.39,
+"competition": "HIGH",
+"competition_index": 100
+},
+{
+"keyword": "car body shop near me",
+"search_volume": 480,
+"cpc": 5.08,
+"competition": "MEDIUM",
+"competition_index": 43
+},
+{
+"keyword": "ppf dubai",
+"search_volume": 480,
+"cpc": 16.6,
+"competition": "HIGH",
+"competition_index": 79
+},
+{
+"keyword": "car electrician near me",
+"search_volume": 390,
+"cpc": 4.19,
+"competition": "HIGH",
+"competition_index": 69
+},
+{
+"keyword": "car tinting abu dhabi",
+"search_volume": 390,
+"cpc": 4.08,
+"competition": "HIGH",
+"competition_index": 98
+},
+{
+"keyword": "tyre shop abu dhabi",
+"search_volume": 390,
+"cpc": 1.49,
+"competition": "HIGH",
+"competition_index": 92
+},
+{
+"keyword": "tyre shop ajman",
+"search_volume": 390,
+"cpc": 1,
+"competition": "MEDIUM",
+"competition_index": 60
+},
+{
+"keyword": "window tinting abu dhabi",
+"search_volume": 390,
+"cpc": 4.08,
+"competition": "HIGH",
+"competition_index": 98
+},
+{
+"keyword": "auto repair abu dhabi",
+"search_volume": 320,
+"cpc": 4.39,
+"competition": "MEDIUM",
+"competition_index": 59
+},
+{
+"keyword": "car ac gas refill near me",
+"search_volume": 320,
+"cpc": 5.94,
+"competition": "HIGH",
+"competition_index": 85
+},
+{
+"keyword": "car ac repair dubai",
+"search_volume": 320,
+"cpc": 21.07,
+"competition": "HIGH",
+"competition_index": 68
+},
+{
+"keyword": "car detailing abu dhabi",
+"search_volume": 320,
+"cpc": 2.26,
+"competition": "HIGH",
+"competition_index": 82
+},
+{
+"keyword": "car detailing sharjah",
+"search_volume": 320,
+"cpc": 1.68,
+"competition": "MEDIUM",
+"competition_index": 65
+},
+{
+"keyword": "car repair abu dhabi",
+"search_volume": 320,
+"cpc": 4.39,
+"competition": "MEDIUM",
+"competition_index": 59
+},
+{
+"keyword": "car service abu dhabi",
+"search_volume": 320,
+"cpc": 10.68,
+"competition": "HIGH",
+"competition_index": 80
+},
+{
+"keyword": "auto repair dubai",
+"search_volume": 260,
+"cpc": 9.26,
+"competition": "LOW",
+"competition_index": 26
+},
+{
+"keyword": "car battery replacement abu dhabi",
+"search_volume": 260,
+"cpc": 19.83,
+"competition": "MEDIUM",
+"competition_index": 61
+},
+{
+"keyword": "oil change sharjah",
+"search_volume": 260,
+"cpc": 0.59,
+"competition": "LOW",
+"competition_index": 28
+},
+{
+"keyword": "wheel alignment dubai",
+"search_volume": 260,
+"cpc": 2.92,
+"competition": "HIGH",
+"competition_index": 82
+},
+{
+"keyword": "auto repair sharjah",
+"search_volume": 210,
+"cpc": 1.31,
+"competition": "MEDIUM",
+"competition_index": 63
+},
+{
+"keyword": "car ac repair sharjah",
+"search_volume": 210,
+"cpc": 1.1,
+"competition": "MEDIUM",
+"competition_index": 54
+},
+{
+"keyword": "car repair sharjah",
+"search_volume": 210,
+"cpc": 1.31,
+"competition": "MEDIUM",
+"competition_index": 63
+},
+{
+"keyword": "car wash ras al khaimah",
+"search_volume": 210,
+"cpc": 1.07,
+"competition": "LOW",
+"competition_index": 19
+},
+{
+"keyword": "ceramic coating dubai",
+"search_volume": 210,
+"cpc": 7.01,
+"competition": "HIGH",
+"competition_index": 89
+},
+{
+"keyword": "garage ajman",
+"search_volume": 210,
+"cpc": 1.12,
+"competition": "MEDIUM",
+"competition_index": 47
+},
+{
+"keyword": "gearbox repair near me",
+"search_volume": 210,
+"cpc": 2.64,
+"competition": "HIGH",
+"competition_index": 67
+},
+{
+"keyword": "car ac repair abu dhabi",
+"search_volume": 170,
+"cpc": 3.85,
+"competition": "HIGH",
+"competition_index": 84
+},
+{
+"keyword": "car body shop dubai",
+"search_volume": 170,
+"cpc": 8.56,
+"competition": "LOW",
+"competition_index": 10
+},
+{
+"keyword": "car polish dubai",
+"search_volume": 170,
+"cpc": 6.25,
+"competition": "HIGH",
+"competition_index": 100
+},
+{
+"keyword": "car tinting sharjah",
+"search_volume": 170,
+"cpc": 3.02,
+"competition": "HIGH",
+"competition_index": 94
+},
+{
+"keyword": "car wash al ain",
+"search_volume": 170,
+"cpc": 0.98,
+"competition": "LOW",
+"competition_index": 29
+},
+{
+"keyword": "ceramic coating near me",
+"search_volume": 170,
+"cpc": 4,
+"competition": "LOW",
+"competition_index": 30
+},
+{
+"keyword": "oil change dubai",
+"search_volume": 170,
+"cpc": 8.97,
+"competition": "HIGH",
+"competition_index": 99
+},
+{
+"keyword": "wheel alignment sharjah",
+"search_volume": 170,
+"cpc": 1.25,
+"competition": "HIGH",
+"competition_index": 75
+},
+{
+"keyword": "car wash al qusais",
+"search_volume": 140,
+"cpc": 0.97,
+"competition": "MEDIUM",
+"competition_index": 65
+},
+{
+"keyword": "gearbox repair sharjah",
+"search_volume": 140,
+"cpc": 1.65,
+"competition": "HIGH",
+"competition_index": 68
+},
+{
+"keyword": "ppf abu dhabi",
+"search_volume": 140,
+"cpc": 5.6,
+"competition": "HIGH",
+"competition_index": 77
+},
+{
+"keyword": "car polish sharjah",
+"search_volume": 110,
+"cpc": 1.44,
+"competition": "MEDIUM",
+"competition_index": 51
+},
+{
+"keyword": "car service center dubai",
+"search_volume": 110,
+"cpc": 3.39,
+"competition": "MEDIUM",
+"competition_index": 49
+},
+{
+"keyword": "tyre shop ras al khaimah",
+"search_volume": 110,
+"cpc": 0.55,
+"competition": "MEDIUM",
+"competition_index": 60
+},
+{
+"keyword": "brake repair near me",
+"search_volume": 90,
+"cpc": 1.65,
+"competition": "HIGH",
+"competition_index": 70
+},
+{
+"keyword": "car battery replacement sharjah",
+"search_volume": 90,
+"cpc": 7.62,
+"competition": "HIGH",
+"competition_index": 94
+},
+{
+"keyword": "car denting painting near me",
+"search_volume": 90,
+"cpc": 6.1,
+"competition": "HIGH",
+"competition_index": 77
+},
+{
+"keyword": "car detailing ajman",
+"search_volume": 90,
+"cpc": 1.12,
+"competition": "MEDIUM",
+"competition_index": 52
+},
+{
+"keyword": "car electrician dubai",
+"search_volume": 90,
+"cpc": 13.61,
+"competition": "HIGH",
+"competition_index": 84
+},
+{
+"keyword": "car polish abu dhabi",
+"search_volume": 90,
+"cpc": 3.24,
+"competition": "HIGH",
+"competition_index": 96
+},
+{
+"keyword": "car service ajman",
+"search_volume": 90,
+"cpc": 2.09,
+"competition": "MEDIUM",
+"competition_index": 50
+},
+{
+"keyword": "car wash umm ramool",
+"search_volume": 90,
+"cpc": 0.96,
+"competition": "MEDIUM",
+"competition_index": 52
+},
+{
+"keyword": "ceramic coating abu dhabi",
+"search_volume": 90,
+"cpc": 3.89,
+"competition": "HIGH",
+"competition_index": 69
+},
+{
+"keyword": "garage ras al khaimah",
+"search_volume": 90,
+"cpc": 1.6,
+"competition": "MEDIUM",
+"competition_index": 36
+},
+{
+"keyword": "garage umm ramool",
+"search_volume": 90,
+"cpc": 3.7,
+"competition": "HIGH",
+"competition_index": 80
+},
+{
+"keyword": "oil change ajman",
+"search_volume": 90,
+"cpc": 0.41,
+"competition": "HIGH",
+"competition_index": 68
+},
+{
+"keyword": "tyre shop al ain",
+"search_volume": 90,
+"cpc": 0.83,
+"competition": "HIGH",
+"competition_index": 73
+},
+{
+"keyword": "tyres ajman",
+"search_volume": 90,
+"cpc": 1.14,
+"competition": "HIGH",
+"competition_index": 81
+},
+{
+"keyword": "wheel alignment abu dhabi",
+"search_volume": 90,
+"cpc": 1.33,
+"competition": "HIGH",
+"competition_index": 86
+},
+{
+"keyword": "car ac repair ajman",
+"search_volume": 70,
+"cpc": 2.34,
+"competition": "MEDIUM",
+"competition_index": 57
+},
+{
+"keyword": "car repair ajman",
+"search_volume": 70,
+"cpc": 1.28,
+"competition": "MEDIUM",
+"competition_index": 64
+},
+{
+"keyword": "car tinting ajman",
+"search_volume": 70,
+"cpc": 2.69,
+"competition": "HIGH",
+"competition_index": 72
+},
+{
+"keyword": "car wash business bay",
+"search_volume": 70,
+"cpc": 1.32,
+"competition": "MEDIUM",
+"competition_index": 39
+},
+{
+"keyword": "ceramic coating sharjah",
+"search_volume": 70,
+"cpc": 1.89,
+"competition": "MEDIUM",
+"competition_index": 40
+},
+{
+"keyword": "garage al ain",
+"search_volume": 70,
+"cpc": 3.82,
+"competition": "MEDIUM",
+"competition_index": 45
+},
+{
+"keyword": "gearbox repair dubai",
+"search_volume": 70,
+"cpc": 13.01,
+"competition": "MEDIUM",
+"competition_index": 56
+},
+{
+"keyword": "tyre shop umm ramool",
+"search_volume": 70,
+"cpc": 1.03,
+"competition": "HIGH",
+"competition_index": 67
+},
+{
+"keyword": "car service ras al khaimah",
+"search_volume": 50,
+"cpc": 0.96,
+"competition": "MEDIUM",
+"competition_index": 48
+},
+{
+"keyword": "oil change abu dhabi",
+"search_volume": 50,
+"cpc": 5.73,
+"competition": "HIGH",
+"competition_index": 89
+},
+{
+"keyword": "ppf sharjah",
+"search_volume": 50,
+"cpc": 4.16,
+"competition": "MEDIUM",
+"competition_index": 41
+},
+{
+"keyword": "tyre shop al qusais",
+"search_volume": 50,
+"cpc": 0.78,
+"competition": "HIGH",
+"competition_index": 96
+},
+{
+"keyword": "wheel alignment ajman",
+"search_volume": 50,
+"cpc": 0.76,
+"competition": "HIGH",
+"competition_index": 80
+},
+{
+"keyword": "window tinting sharjah",
+"search_volume": 50,
+"cpc": 4.35,
+"competition": "MEDIUM",
+"competition_index": 66
+},
+{
+"keyword": "windshield replacement near me",
+"search_volume": 50,
+"cpc": 1.64,
+"competition": "HIGH",
+"competition_index": 84
+},
+{
+"keyword": "car ac gas refill dubai",
+"search_volume": 40,
+"cpc": 19.72,
+"competition": "MEDIUM",
+"competition_index": 40
+},
+{
+"keyword": "car polish ajman",
+"search_volume": 40,
+"cpc": 0.22,
+"competition": "HIGH",
+"competition_index": 82
+},
+{
+"keyword": "car service al ain",
+"search_volume": 40,
+"cpc": 2.2,
+"competition": "HIGH",
+"competition_index": 80
+},
+{
+"keyword": "car service center sharjah",
+"search_volume": 40,
+"cpc": 1.43,
+"competition": "MEDIUM",
+"competition_index": 61
+},
+{
+"keyword": "ppf ajman",
+"search_volume": 40,
+"cpc": 12.07,
+"competition": "MEDIUM",
+"competition_index": 49
+},
+{
+"keyword": "car ac repair ras al khaimah",
+"search_volume": 30,
+"cpc": 0.82,
+"competition": "MEDIUM",
+"competition_index": 54
+},
+{
+"keyword": "car battery replacement ajman",
+"search_volume": 30,
+"cpc": 7.82,
+"competition": "MEDIUM",
+"competition_index": 54
+},
+{
+"keyword": "car battery replacement al ain",
+"search_volume": 30,
+"cpc": 8.38,
+"competition": "HIGH",
+"competition_index": 85
+},
+{
+"keyword": "car detailing al ain",
+"search_volume": 30,
+"cpc": 1.66,
+"competition": "HIGH",
+"competition_index": 76
+},
+{
+"keyword": "car detailing ras al khaimah",
+"search_volume": 30,
+"cpc": 5.35,
+"competition": "LOW",
+"competition_index": 26
+},
+{
+"keyword": "car repair al ain",
+"search_volume": 30,
+"cpc": null,
+"competition": "LOW",
+"competition_index": 26
+},
+{
+"keyword": "car repair ras al khaimah",
+"search_volume": 30,
+"cpc": 2.42,
+"competition": "HIGH",
+"competition_index": 68
+},
+{
+"keyword": "garage al qusais",
+"search_volume": 30,
+"cpc": 2.02,
+"competition": "HIGH",
+"competition_index": 75
+},
+{
+"keyword": "tyres al ain",
+"search_volume": 30,
+"cpc": 0.67,
+"competition": "HIGH",
+"competition_index": 76
+},
+{
+"keyword": "tyres ras al khaimah",
+"search_volume": 30,
+"cpc": 0.63,
+"competition": "HIGH",
+"competition_index": 78
+},
+{
+"keyword": "windshield replacement dubai",
+"search_volume": 30,
+"cpc": 5.92,
+"competition": "MEDIUM",
+"competition_index": 50
+},
+{
+"keyword": "car ac gas refill abu dhabi",
+"search_volume": 20,
+"cpc": 8.64,
+"competition": "HIGH",
+"competition_index": 86
+},
+{
+"keyword": "car ac repair al ain",
+"search_volume": 20,
+"cpc": null,
+"competition": "MEDIUM",
+"competition_index": 34
+},
+{
+"keyword": "car battery replacement ras al khaimah",
+"search_volume": 20,
+"cpc": 9.71,
+"competition": "MEDIUM",
+"competition_index": 58
+},
+{
+"keyword": "car electrician sharjah",
+"search_volume": 20,
+"cpc": 0.61,
+"competition": "MEDIUM",
+"competition_index": 57
+},
+{
+"keyword": "car service center abu dhabi",
+"search_volume": 20,
+"cpc": 2.5,
+"competition": "HIGH",
+"competition_index": 76
+},
+{
+"keyword": "car tinting ras al khaimah",
+"search_volume": 20,
+"cpc": 2.56,
+"competition": "MEDIUM",
+"competition_index": 40
+},
+{
+"keyword": "car wash sheikh zayed road",
+"search_volume": 20,
+"cpc": 0.55,
+"competition": "HIGH",
+"competition_index": 71
+},
+{
+"keyword": "ceramic coating ajman",
+"search_volume": 20,
+"cpc": 0.31,
+"competition": "MEDIUM",
+"competition_index": 54
+},
+{
+"keyword": "gearbox repair abu dhabi",
+"search_volume": 20,
+"cpc": 7.93,
+"competition": "MEDIUM",
+"competition_index": 48
+},
+{
+"keyword": "window tinting ajman",
+"search_volume": 20,
+"cpc": 4.22,
+"competition": "MEDIUM",
+"competition_index": 36
+},
+{
+"keyword": "windshield replacement sharjah",
+"search_volume": 20,
+"cpc": 1.25,
+"competition": "HIGH",
+"competition_index": 75
+},
+{
+"keyword": "brake repair abu dhabi",
+"search_volume": 10,
+"cpc": null,
+"competition": "LOW",
+"competition_index": 21
+},
+{
+"keyword": "brake repair dubai",
+"search_volume": 10,
+"cpc": 3.59,
+"competition": "MEDIUM",
+"competition_index": 40
+},
+{
+"keyword": "car ac repair al qusais",
+"search_volume": 10,
+"cpc": 11.71,
+"competition": "HIGH",
+"competition_index": 99
+},
+{
+"keyword": "car battery replacement al qusais",
+"search_volume": 10,
+"cpc": null,
+"competition": "HIGH",
+"competition_index": 95
+},
+{
+"keyword": "car body shop abu dhabi",
+"search_volume": 10,
+"cpc": 7.89,
+"competition": "HIGH",
+"competition_index": 100
+},
+{
+"keyword": "oil change ras al khaimah",
+"search_volume": 10,
+"cpc": 0.29,
+"competition": "MEDIUM",
+"competition_index": 38
+},
+{
+"keyword": "wheel alignment al qusais",
+"search_volume": 10,
+"cpc": 0.37,
+"competition": "MEDIUM",
+"competition_index": 66
+},
+{
+"keyword": "wheel alignment ras al khaimah",
+"search_volume": 10,
+"cpc": 0.98,
+"competition": "MEDIUM",
+"competition_index": 51
+},
+{
+"keyword": "auto repair ajman",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair al ain",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair al qusais",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair ras al khaimah",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "auto repair umm ramool",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair ajman",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair al ain",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair al qusais",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair ras al khaimah",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair sharjah",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "brake repair umm ramool",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill ajman",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill al ain",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill al qusais",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill ras al khaimah",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill sharjah",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac gas refill umm ramool",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car ac repair umm ramool",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car battery replacement umm ramool",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop ajman",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop al ain",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop al qusais",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop ras al khaimah",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop sharjah",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car body shop umm ramool",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting abu dhabi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting ajman",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting al ain",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting al qusais",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting ras al khaimah",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting sharjah",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car denting painting umm ramool",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing al qusais",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing jabal ali",
+"search_volume": 0,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car detailing umm ramool",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician abu dhabi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician ajman",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician al ain",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician al qusais",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician ras al khaimah",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car electrician umm ramool",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish al ain",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish al qusais",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish ras al khaimah",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car polish umm ramool",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair al qusais",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car repair umm ramool",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service al qusais",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center ajman",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center al ain",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center al qusais",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center ras al khaimah",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service center umm ramool",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car service umm ramool",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting al ain",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting al qusais",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car tinting umm ramool",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car wash al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car wash al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car wash al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car wash al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car wash al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car wash al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car wash al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car wash al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car wash ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car wash downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car wash dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car wash dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car wash dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car wash dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car wash dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car wash hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car wash jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car wash nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car wash naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car wash port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "car wash ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating al ain",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating al qusais",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating ras al khaimah",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ceramic coating umm ramool",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "garage al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "garage al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "garage al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "garage al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "garage al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "garage al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "garage al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "garage al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "garage ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "garage business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "garage downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "garage dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "garage dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "garage dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "garage dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "garage dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "garage hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "garage jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "garage nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "garage naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "garage port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "garage ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "garage sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair ajman",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair al ain",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair al qusais",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair ras al khaimah",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "gearbox repair umm ramool",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change al ain",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change al qusais",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "oil change umm ramool",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf al ain",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf al qusais",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf ras al khaimah",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "ppf umm ramool",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyre shop al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyre shop al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyre shop al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyre shop al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyre shop al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyre shop al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyre shop al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyre shop al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyre shop ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyre shop business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyre shop downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyre shop dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyre shop dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyre shop dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyre shop dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyre shop dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyre shop hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyre shop jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyre shop nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyre shop naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyre shop port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyre shop ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyre shop sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres al qusais",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "tyres umm ramool",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment al ain",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "wheel alignment umm ramool",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting al ain",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting al qusais",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting ras al khaimah",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "window tinting umm ramool",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement abu dhabi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement ajman",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement al ain",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement al bada'a",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement al garhoud",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement al khabisi",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement al mina",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement al quoz community",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement al qusais",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement al qusais industrial area",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement al rigga",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement al wasl",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement ayal nasir",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement business bay",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement downtown dubai",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement dubai international airport",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement dubai investment park 1",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement dubai investment park 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement dubai investments park",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement dubai silicon oasis",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement hor al anz",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement jabal ali",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement nadd al hamar",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement naif",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement port saeed",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement ras al khaimah",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement ras al khor industrial 2",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement sheikh zayed road",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+},
+{
+"keyword": "windshield replacement umm ramool",
+"search_volume": null,
+"cpc": null,
+"competition": null,
+"competition_index": null
+}
+]
