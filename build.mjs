@@ -77,7 +77,7 @@ function page({ url, title, desc, body, index = true, crumbs = [], jsonld = [] }
   const crumbHtml = crumbs.length
     ? `<div class="crumbs">${crumbs.map((c, i) => (i < crumbs.length - 1 ? `<a href="${c[1]}">${esc(c[0])}</a>` : esc(c[0]))).join(" › ")}</div>`
     : "";
-  return `<!doctype html><html lang="en-AE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  return `<!doctype html><html lang="en-AE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="google-site-verification" content="T7P9BtFZC-WtzLg00yMenWgH9cVu4n0ETaJ80M61Lz0">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${canon}">
 <meta name="robots" content="${index && LIVE ? "index,follow" : "noindex,follow"}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canon}"><meta property="og:site_name" content="SpannerScore">
 <style>${CSS}</style>${ld}</head><body>

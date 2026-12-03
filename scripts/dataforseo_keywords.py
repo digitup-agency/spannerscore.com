@@ -1,4 +1,5 @@
 """Keyword volumes for UAE (location 2784, English) via DataForSEO Google Ads search volume.
+# trigger: initial UAE keyword run 2026-12-04
 
 Seeds = services x (emirates + top areas from data/garages.json). Output data/keywords.json.
 Needs secrets DATAFORSEO_LOGIN / DATAFORSEO_PASSWORD. Exits quietly if missing.
