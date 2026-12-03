@@ -4,7 +4,7 @@
 Seeds = services x (emirates + top areas from data/garages.json). Output data/keywords.json.
 Needs secrets DATAFORSEO_LOGIN / DATAFORSEO_PASSWORD. Exits quietly if missing.
 """
-import os, json, base64, urllib.request, pathlib, itertools
+import os, json, base64, urllib.request, urllib.error, pathlib, itertools
 
 login, pwd = os.getenv("DATAFORSEO_LOGIN"), os.getenv("DATAFORSEO_PASSWORD")
 if not login or not pwd:
@@ -38,9 +38,13 @@ for i in range(0, len(kws), 1000):
     body = json.dumps([{"keywords": kws[i:i + 1000], "location_code": 2784, "language_code": "en"}]).encode()
     req = urllib.request.Request(
         "https://api.dataforseo.com/v3/keywords_data/google_ads/search_volume/live",
-        data=body, headers={"Authorization": f"Basic {auth}", "Content-Type": "application/json"},
+        data=body, headers={"Authorization": f"Basic {auth}", "Content-Type": "application/json", "User-Agent": "spannerscore-research/1.0"},
     )
-    resp = json.loads(urllib.request.urlopen(req, timeout=120).read())
+    try:
+        resp = json.loads(urllib.request.urlopen(req, timeout=120).read())
+    except urllib.error.HTTPError as e:
+        print("HTTP", e.code, e.read()[:1000])
+        raise
     for t in resp.get("tasks", []):
         print("task", t.get("status_code"), t.get("status_message"), "cost", t.get("cost"))
         for r in t.get("result") or []:
